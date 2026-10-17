@@ -1,6 +1,6 @@
 # Solventa · APIs e infraestructura
 
-Solventa es una aseguradora digital académica, API-first, orientada a ofrecer seguros desde canales web, móvil y socios. El caso de negocio contempla cotización, suscripción, emisión, siniestros, pagos y personalización mediante Open Finance y Open Data bajo consentimiento. El seguro de vida hipotecario es el caso insignia para combinar precio personalizado, explicabilidad y protección de datos.
+Solventa es una aseguradora digital, API-first, orientada a ofrecer seguros desde canales web, móvil y socios. El caso de negocio contempla cotización, suscripción, emisión, siniestros, pagos y personalización mediante Open Finance y Open Data bajo consentimiento. El seguro de vida hipotecario es el caso insignia para combinar precio personalizado, explicabilidad y protección de datos.
 
 La solución separa capacidades de negocio en contextos delimitados: cada dominio es propietario de sus datos y reglas; los BFF adaptan los contratos al canal sin calcular primas ni emitir tokens. La comunicación es síncrona para las consultas interactivas y, en la arquitectura objetivo, asíncrona para procesos durables mediante eventos versionados e idempotencia.
 
