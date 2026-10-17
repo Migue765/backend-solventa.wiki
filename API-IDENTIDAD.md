@@ -6,7 +6,7 @@
 
 Servicio Flask propietario de usuarios, credenciales y emisión de tokens de Solventa. Los BFF le delegan registro, login, renovación y revocación; no guardan contraseñas ni emiten JWT.
 
-Corresponde al contexto Identidad y Cliente, a D-02/D-05/D-12 de la arquitectura v7.0 y al onboarding de los canales descrito por el enunciado. **El alcance actual es autenticación y registro**, no KYC/AML externo, biometría ni gestión de consentimiento Open Finance.
+Corresponde al contexto Identidad y Cliente, a D-02/D-05/D-12 de la arquitectura v7.0 y al onboarding de los canales descrito por el caso de negocio. **El alcance actual es autenticación y registro**, no KYC/AML externo, biometría ni gestión de consentimiento Open Finance.
 
 **Referencia:** [`services/identidad`, `f119ee3`](https://github.com/Migue765/backend-solventa/tree/f119ee3db8a5813d93ddcfab8eabfcaa4147ef25/services/identidad). [OpenAPI disponible](https://github.com/Migue765/backend-solventa/blob/f119ee3db8a5813d93ddcfab8eabfcaa4147ef25/contracts/openapi/identidad-v1.yaml).
 

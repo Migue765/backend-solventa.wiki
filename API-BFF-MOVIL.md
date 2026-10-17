@@ -6,7 +6,7 @@
 
 Fachada sin estado del canal móvil, separada de web por D-05 de la arquitectura v7.0. Delega el registro, login, renovación y revocación a Identidad y valida access tokens del canal `movil`.
 
-El enunciado prevé siniestros con cámara, biometría, notificaciones push, geolocalización y billetera offline. **Estas capacidades no tienen endpoints implementados en este BFF en el corte documentado. Tampoco hay rutas móviles de cotización.**
+El caso de negocio prevé siniestros con cámara, biometría, notificaciones push, geolocalización y billetera offline. **Estas capacidades no tienen endpoints implementados en este BFF en el corte documentado. Tampoco hay rutas móviles de cotización.**
 
 **Referencia:** [`services/bff-movil`, `f119ee3`](https://github.com/Migue765/backend-solventa/tree/f119ee3db8a5813d93ddcfab8eabfcaa4147ef25/services/bff-movil). [OpenAPI](https://github.com/Migue765/backend-solventa/blob/f119ee3db8a5813d93ddcfab8eabfcaa4147ef25/contracts/openapi/bff-movil-v1.yaml).
 

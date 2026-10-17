@@ -11,7 +11,7 @@ Solventa es una aseguradora digital, orientada a ofrecer seguros desde canales w
    3. [API BFF WEB](API-BFF-WEB)
    4. [API BFF MOVIL](API-BFF-MOVIL)
 
-Cada página de servicio contiene el contrato de sus solicitudes HTTP, validaciones, respuestas, errores y un diagrama de secuencia por operación. Los dos cuerpos de `/oauth/token` tienen secuencias independientes.
+Cada página de servicio contiene el contrato de sus solicitudes HTTP, validaciones, respuestas, errores y diagramas de secuencia. Los dos cuerpos de `/oauth/token` tienen secuencias independientes.
 
 ## Alcance y estado documentado
 
@@ -77,14 +77,14 @@ sequenceDiagram
 | Correlación | `X-Correlation-ID`; el formato de error depende del servicio |
 | Ejemplos | Datos ficticios, nunca credenciales, tokens ni información de personas reales |
 
-Un estado `201` confirma la persistencia de lo descrito por el endpoint, **no** un cobro ni una póliza emitida. Los valores de las primas son una simulación académica, no una tarifa actuarial o comercial validada.
+Un estado `201` confirma la persistencia de lo descrito por el endpoint, **no** un cobro ni una póliza emitida. Los importes calculados no constituyen una tarifa actuarial o comercial validada.
 
 ## Fuentes y trazabilidad
 
 | Fuente | Uso en la Wiki |
 |---|---|
 | **Documento de arquitectura de Software, versión 7.0**, 26/09/2026, suministrado en PDF | Problema y objetivos, pp. 2–3; decisiones D-01 a D-12, pp. 4–5; contextos y componentes, pp. 8–14; despliegue, pp. 15–16; ASR, pp. 17–36 |
-| **Caso Solventa MISW4501-2026**, suministrado como `enunciados-proyecto.pdf` | Contexto de negocio, pp. 3–5; integraciones y recorridos, pp. 8–9; canales y atributos de calidad |
+| **Caso de negocio Solventa**, suministrado en PDF | Contexto de negocio, pp. 3–5; integraciones y recorridos, pp. 8–9; canales y atributos de calidad |
 | [Servicios y pruebas](https://github.com/Migue765/backend-solventa/tree/f119ee3db8a5813d93ddcfab8eabfcaa4147ef25/services) | Fuente de verdad de los contratos y secuencias implementados |
 | [Contratos OpenAPI](https://github.com/Migue765/backend-solventa/tree/f119ee3db8a5813d93ddcfab8eabfcaa4147ef25/contracts/openapi) | Contratos versionados disponibles; algunas rutas/campos del código aún no están reflejados allí |
 | [Terraform](https://github.com/Migue765/backend-solventa/tree/f119ee3db8a5813d93ddcfab8eabfcaa4147ef25/terraform) y [Kubernetes](https://github.com/Migue765/backend-solventa/tree/f119ee3db8a5813d93ddcfab8eabfcaa4147ef25/deploy/k8s) | Infraestructura declarada, no evidencia de recursos aplicados |

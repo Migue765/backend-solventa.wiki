@@ -4,7 +4,7 @@
 
 ## Propósito y alcance
 
-Fachada sin estado para el canal web. Adapta Identidad y Cotización sin guardar sesiones, contraseñas o reglas de negocio. Responde a D-02/D-05 del documento de arquitectura y a la experiencia web completa prevista en el enunciado; **hoy solo implementa identidad y el recorrido de cotización/suscripción inicial**.
+Fachada sin estado para el canal web. Adapta Identidad y Cotización sin guardar sesiones, contraseñas o reglas de negocio. Responde a D-02/D-05 del documento de arquitectura y a la experiencia web completa prevista en el caso de negocio; **hoy solo implementa identidad y el recorrido de cotización/suscripción inicial**.
 
 **Referencia:** [`services/bff-web`, `f119ee3`](https://github.com/Migue765/backend-solventa/tree/f119ee3db8a5813d93ddcfab8eabfcaa4147ef25/services/bff-web). [OpenAPI versionado](https://github.com/Migue765/backend-solventa/blob/f119ee3db8a5813d93ddcfab8eabfcaa4147ef25/contracts/openapi/bff-web-v1.yaml). La Wiki sigue el código cuando hay diferencias con ese YAML.
 

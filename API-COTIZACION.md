@@ -6,7 +6,7 @@
 
 Servicio Flask propietario del cálculo, las solicitudes, ofertas, selecciones y el comienzo de la suscripción. Implementa reglas versionadas y conserva una instantánea de la decisión con hash y un registro de outbox.
 
-Se alinea con Cotización, D-02/D-06 y ASR-AUD-01 del documento de arquitectura v7.0 y con los recorridos de cotización y vida hipotecaria del enunciado. **El perfil de riesgo es simulado**; no hay consulta real a Perfilamiento, Open Finance, Open Data o burós. La suscripción automática actual aprueba y deja el pago pendiente: no representa una póliza emitida.
+Se alinea con Cotización, D-02/D-06 y ASR-AUD-01 del documento de arquitectura v7.0 y con los recorridos de cotización y vida hipotecaria del caso de negocio. **El perfil de riesgo es simulado**; no hay consulta real a Perfilamiento, Open Finance, Open Data o burós. La suscripción automática actual aprueba y deja el pago pendiente: no representa una póliza emitida.
 
 Referencia: [`services/cotizacion`, commit `f119ee3`](https://github.com/Migue765/backend-solventa/tree/f119ee3db8a5813d93ddcfab8eabfcaa4147ef25/services/cotizacion). El servicio no tiene un OpenAPI propio versionado en `contracts/openapi` en este corte; los contratos siguientes se extraen de las rutas, esquemas, serializadores y casos de uso reales.
 
@@ -291,30 +291,9 @@ sequenceDiagram
 
 **Path:** referencia AQT. **Query obligatoria:** `clienteId=<UUID>`. Sin body.
 
-**Respuesta:** 200 con `ResultadoOfertas`. **Errores:** 400 por cliente inválido; 404 por solicitud ausente/de otro cliente; 422 si la oferta académica no puede reconstruirse; 500 inesperado.
+**Respuesta:** 200 con `ResultadoOfertas`. **Errores:** 400 por cliente inválido; 404 por solicitud ausente/de otro cliente; 422 si la oferta no puede reconstruirse desde la instantánea; 500 inesperado.
 
-Para `academico-v1`, los planes se reconstruyen desde la instantánea original sin consultar otra vez el perfil ni recalcular con reglas actuales. Las solicitudes históricas usan el adaptador legado simulado. Una oferta vencida puede aparecer con estado `vencida`; listar no equivale a poder seleccionarla.
-
-```mermaid
-sequenceDiagram
-    participant B as BFF Web
-    participant H as Cotizacion HTTP
-    participant U as GestionarOfertas
-    participant DB as Solicitudes y selecciones
-    participant L as Perfil simulado legado
-    B->>H: GET ofertas con clienteId
-    H->>U: Listar para solicitud y cliente
-    U->>DB: Obtener solicitud propia y seleccion
-    alt Modelo academico
-        U->>U: Reconstruir planes de instantanea y marcar vigencia
-    else Decision historica
-        U->>L: Consultar adaptador legado
-        L-->>U: Factor y tarifa simulados
-        U->>U: Generar ofertas legadas
-    end
-    U-->>H: ResultadoOfertas
-    H-->>B: 200 con ofertas
-```
+Para las solicitudes calculadas con el modelo de planes, los planes se reconstruyen desde la instantánea original sin consultar otra vez el perfil ni recalcular con reglas actuales. Las solicitudes históricas usan el adaptador legado simulado. Una oferta vencida puede aparecer con estado `vencida`; listar no equivale a poder seleccionarla.
 
 ### GET /v1/solicitudes-cotizacion/{id}/seleccion
 
@@ -431,9 +410,9 @@ sequenceDiagram
     end
 ```
 
-## Tarificación y límites académicos
+## Tarificación y reglas de cálculo
 
-`academico-v1` usa base asegurada, tasa de producto, score simulado, factor del plan y duración; redondea una vez al peso COP y conserva dos decimales en transporte. Factores de plan: Esencial 1.00, Integral 1.15, Premium 1.30. La vigencia predeterminada de la cotización es 30 días.
+El modelo de planes usa base asegurada, tasa de producto, score simulado, factor del plan y duración; redondea una vez al peso COP y conserva dos decimales en transporte. Factores de plan: Esencial 1.00, Integral 1.15, Premium 1.30. La vigencia predeterminada de la cotización es 30 días.
 
 | Producto | Base / tasa | Periodicidad |
 |---|---|---|
@@ -445,7 +424,7 @@ sequenceDiagram
 | Protección de pagos | 6 × `monthlyPayment` / 0.005 | Mensual |
 | Vida hipotecaria | `mortgageBalance` / 0.0005 | Mensual |
 
-Ejemplo académico: saldo `180000000`, score `0.50` → primas `99000.00`, `113850.00`, `128700.00` COP/mes. Los datos declarativos no agregan otros factores de precio. `/v1/cotizaciones` trabaja con las coberturas explícitas; para viajes con duración y planes se usa la solicitud.
+Ejemplo de cálculo: saldo `180000000`, score `0.50` → primas `99000.00`, `113850.00`, `128700.00` COP/mes. Los datos declarativos no agregan otros factores de precio. `/v1/cotizaciones` trabaja con las coberturas explícitas; para viajes con duración y planes se usa la solicitud.
 
 ## Fuentes de contrato
 
