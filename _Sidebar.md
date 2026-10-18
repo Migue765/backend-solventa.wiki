@@ -12,3 +12,7 @@
 4. [API BFF MOVIL](API-BFF-MOVIL)
 
 Perfilamiento y los demás servicios previstos se relacionan con su estado en [Home](Home).
+
+### 3. Calidad
+
+[Cobertura de código](Cobertura-de-codigo)

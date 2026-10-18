@@ -1,0 +1,120 @@
+{
+  "updated_at": "2026-10-18T23:29:33+00:00",
+  "metric": "line_coverage",
+  "target_percent": 80,
+  "aggregation": "sum(covered_lines) / sum(measured_lines)",
+  "repositories": [
+    {
+      "name": "Web",
+      "repository": "JazminCorAndes/solventa-web-pf2",
+      "branch": "master",
+      "source_sha": "79c808f4a8e9421edd70e41a0cba46728bf1a454",
+      "stable_sha": "78458e49ef6a81754ceb9ab230eac6029605ae98",
+      "tree_sha": "24093191415a9adb91762ba7efc5581a2a627526",
+      "covered": 1969,
+      "total": 2237,
+      "percentage": 88.02,
+      "modules": [
+        {
+          "name": "Web",
+          "covered": 1969,
+          "total": 2237
+        }
+      ],
+      "check_id": 117816470607,
+      "check_app_id": 5277435,
+      "measured_at": "2026-10-18T23:09:32Z",
+      "check_url": "https://github.com/JazminCorAndes/solventa-web-pf2/runs/117816470607",
+      "api_url": "https://api.github.com/repos/JazminCorAndes/solventa-web-pf2/check-runs/117816470607",
+      "ci_run_url": "https://github.com/JazminCorAndes/solventa-web-pf2/actions/runs/39175348555",
+      "ci_run_id": 39175348555,
+      "evidence": {
+        "title": "Cobertura web: 88.02% en líneas",
+        "summary": "Cobertura web: 88.02% en líneas\n\n> 🎯 **Objetivo recomendado: 80 % en líneas y ramas.** Referencia de mejora; no bloquea la integración.\n\n| Módulo | Métrica | Cobertura | Cubiertas / total | Pendientes | Frente al objetivo |\n| --- | --- | ---: | ---: | ---: | --- |\n| Web | Líneas | **88.02%** | 1969 / 2237 | 268 | 🟢 Objetivo alcanzado |\n| Web | Ramas | **84.66%** | 1209 / 1428 | 219 | 🟢 Objetivo alcanzado |\n\n### Pruebas\n\n| ✅ Correctas | ❌ Fallidas | ⏭️ Omitidas | Total |\n| ---: | ---: | ---: | ---: |\n| 466 | 0 | 0 | 466 |\n\n**Alcance:** Código instrumentado por Angular/Vitest V8. No incluye pruebas E2E ni servicios externos.\n\nLos indicadores comparan cada métrica con el objetivo. **pp** = puntos porcentuales.\n\n**Revisión compilada:** [`79c808f4a8e9421edd70e41a0cba46728bf1a454`](https://github.com/JazminCorAndes/solventa-web-pf2/commit/79c808f4a8e9421edd70e41a0cba46728bf1a454).\n\n[Informe HTML de cobertura](http://localhost:8080/job/solventa-web/job/pr-checks/job/PR-38/1/artifact/coverage/solventa-web-pf2/index.html) · [Pruebas JUnit](http://localhost:8080/job/solventa-web/job/pr-checks/job/PR-38/1/testReport/)\n"
+      }
+    },
+    {
+      "name": "Android",
+      "repository": "JUANES545/solventa-app-pf2",
+      "branch": "master",
+      "source_sha": "c337a95569070f38f7d2045b80dce4cd5bfd2c1c",
+      "stable_sha": "b0290e5377ea67253275a54d8bf24d14370bb630",
+      "tree_sha": "0cc04c7d1e21b4c0e0ebfb03b9d8382c7cc109d6",
+      "covered": 76,
+      "total": 575,
+      "percentage": 13.22,
+      "modules": [
+        {
+          "name": "App",
+          "covered": 76,
+          "total": 575
+        }
+      ],
+      "check_id": 117791875194,
+      "check_app_id": 5247357,
+      "measured_at": "2026-10-18T21:17:54Z",
+      "check_url": "https://github.com/JUANES545/solventa-app-pf2/runs/117791875194",
+      "api_url": "https://api.github.com/repos/JUANES545/solventa-app-pf2/check-runs/117791875194",
+      "ci_run_url": "https://github.com/JUANES545/solventa-app-pf2/actions/runs/39168460831",
+      "ci_run_id": 39168460831,
+      "evidence": {
+        "title": "Cobertura JVM: 13.22% en líneas",
+        "summary": "Cobertura JVM: 13.22% en líneas\n\n> 🎯 **Objetivo recomendado: 80 % en líneas y ramas.** Referencia de mejora; no bloquea la integración.\n\n| Módulo | Métrica | Cobertura | Cubiertas / total | Pendientes | Frente al objetivo |\n| --- | --- | ---: | ---: | ---: | --- |\n| App | Líneas | **13.22%** | 76 / 575 | 499 | 🟠 A 66.78 pp del objetivo |\n| App | Ramas | **13.91%** | 32 / 230 | 198 | 🟠 A 66.09 pp del objetivo |\n\n### Pruebas JVM\n\n| ✅ Correctas | ❌ Fallidas | ⏭️ Omitidas | Total |\n| ---: | ---: | ---: | ---: |\n| 20 | 0 | 0 | 20 |\n\n**Alcance:** Pruebas JVM. No incluye instrumentación, UI en dispositivo ni dependencias externas.\n\nLos indicadores comparan cada métrica con el objetivo. **pp** = puntos porcentuales.\n\n**Revisión compilada:** [`c337a95569070f38f7d2045b80dce4cd5bfd2c1c`](https://github.com/JUANES545/solventa-app-pf2/commit/c337a95569070f38f7d2045b80dce4cd5bfd2c1c).\n\n[Informe HTML de cobertura](http://localhost:8080/job/solventa-android/job/PR-33/1/artifact/app/build/reports/coverage/unit/html/index.html) · [Pruebas JUnit](http://localhost:8080/job/solventa-android/job/PR-33/1/testReport/)\n"
+      }
+    },
+    {
+      "name": "Backend",
+      "repository": "Migue765/backend-solventa",
+      "branch": "main",
+      "source_sha": "7c8354deeafc1419056d6e0a9ca15b2b5cd9feb5",
+      "stable_sha": "f7aa699e959ace49360f5e2ac24f92fd40ac44ec",
+      "tree_sha": "17af3a6ec966f81be87fe15e115db63996549065",
+      "covered": 4230,
+      "total": 4738,
+      "percentage": 89.28,
+      "modules": [
+        {
+          "name": "Scripts",
+          "covered": 209,
+          "total": 256
+        },
+        {
+          "name": "bff-movil",
+          "covered": 438,
+          "total": 453
+        },
+        {
+          "name": "bff-web",
+          "covered": 1100,
+          "total": 1254
+        },
+        {
+          "name": "cotizacion",
+          "covered": 1587,
+          "total": 1756
+        },
+        {
+          "name": "identidad",
+          "covered": 712,
+          "total": 728
+        },
+        {
+          "name": "perfilamiento",
+          "covered": 184,
+          "total": 291
+        }
+      ],
+      "check_id": 117813730857,
+      "check_app_id": 5278678,
+      "measured_at": "2026-10-18T22:58:32Z",
+      "check_url": "https://github.com/Migue765/backend-solventa/runs/117813730857",
+      "api_url": "https://api.github.com/repos/Migue765/backend-solventa/check-runs/117813730857",
+      "ci_run_url": "https://github.com/Migue765/backend-solventa/actions/runs/39174562844",
+      "ci_run_id": 39174562844,
+      "evidence": {
+        "title": "Cobertura por servicio",
+        "summary": "Cobertura por servicio\n\n> 🎯 **Objetivo recomendado: 80 % en líneas y ramas.** Referencia de mejora; no bloquea la integración.\n\n| Módulo | Métrica | Cobertura | Cubiertas / total | Pendientes | Frente al objetivo |\n| --- | --- | ---: | ---: | ---: | --- |\n| Scripts | Líneas | **81.64%** | 209 / 256 | 47 | 🟢 Objetivo alcanzado |\n| Scripts | Ramas | **76.53%** | 75 / 98 | 23 | 🟠 A 3.47 pp del objetivo |\n| bff-movil | Líneas | **96.69%** | 438 / 453 | 15 | 🟢 Objetivo alcanzado |\n| bff-movil | Ramas | **88.89%** | 48 / 54 | 6 | 🟢 Objetivo alcanzado |\n| bff-web | Líneas | **87.72%** | 1100 / 1254 | 154 | 🟢 Objetivo alcanzado |\n| bff-web | Ramas | **80.38%** | 127 / 158 | 31 | 🟢 Objetivo alcanzado |\n| cotizacion | Líneas | **90.38%** | 1587 / 1756 | 169 | 🟢 Objetivo alcanzado |\n| cotizacion | Ramas | **69.28%** | 212 / 306 | 94 | 🟠 A 10.72 pp del objetivo |\n| identidad | Líneas | **97.80%** | 712 / 728 | 16 | 🟢 Objetivo alcanzado |\n| identidad | Ramas | **86.05%** | 74 / 86 | 12 | 🟢 Objetivo alcanzado |\n| perfilamiento | Líneas | **63.23%** | 184 / 291 | 107 | 🟠 A 16.77 pp del objetivo |\n| perfilamiento | Ramas | **58.33%** | 14 / 24 | 10 | 🟠 A 21.67 pp del objetivo |\n\n### Pruebas\n\n| ✅ Correctas | ❌ Fallidas | ⏭️ Omitidas | Total |\n| ---: | ---: | ---: | ---: |\n| 860 | 0 | 0 | 860 |\n\n**Alcance:** Scripts y servicios implementados. Cada módulo se mide por separado; sin promedio simple ni dependencias externas.\n\nLos indicadores comparan cada métrica con el objetivo. **pp** = puntos porcentuales.\n\n**Revisión compilada:** [`7c8354deeafc1419056d6e0a9ca15b2b5cd9feb5`](https://github.com/Migue765/backend-solventa/commit/7c8354deeafc1419056d6e0a9ca15b2b5cd9feb5).\n\n[Informes de cobertura por módulo](http://localhost:8080/job/solventa-backend/job/pr-checks/job/PR-40/1/artifact/reports/coverage/) · [Pruebas JUnit](http://localhost:8080/job/solventa-backend/job/pr-checks/job/PR-40/1/testReport/)\n"
+      }
+    }
+  ]
+}
