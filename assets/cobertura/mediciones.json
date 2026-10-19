@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-10-18T23:29:33+00:00",
+  "updated_at": "2026-10-19T00:07:28+00:00",
   "metric": "line_coverage",
   "target_percent": 80,
   "aggregation": "sum(covered_lines) / sum(measured_lines)",
@@ -36,31 +36,34 @@
     {
       "name": "Android",
       "repository": "JUANES545/solventa-app-pf2",
-      "branch": "master",
-      "source_sha": "c337a95569070f38f7d2045b80dce4cd5bfd2c1c",
-      "stable_sha": "b0290e5377ea67253275a54d8bf24d14370bb630",
-      "tree_sha": "0cc04c7d1e21b4c0e0ebfb03b9d8382c7cc109d6",
-      "covered": 76,
+      "branch": "feature/cobertura-android",
+      "source_sha": "7ce2028edacdf453c043b14cfdb0271f901bcbb1",
+      "tree_sha": "759682a0424045157645def2fe85d1cc4aed5118",
+      "covered": 489,
       "total": 575,
-      "percentage": 13.22,
+      "percentage": 85.04,
       "modules": [
         {
           "name": "App",
-          "covered": 76,
+          "covered": 489,
           "total": 575
         }
       ],
-      "check_id": 117791875194,
+      "check_id": 117826856601,
       "check_app_id": 5247357,
-      "measured_at": "2026-10-18T21:17:54Z",
-      "check_url": "https://github.com/JUANES545/solventa-app-pf2/runs/117791875194",
-      "api_url": "https://api.github.com/repos/JUANES545/solventa-app-pf2/check-runs/117791875194",
-      "ci_run_url": "https://github.com/JUANES545/solventa-app-pf2/actions/runs/39168460831",
-      "ci_run_id": 39168460831,
+      "measured_at": "2026-10-19T00:02:09Z",
+      "check_url": "https://github.com/JUANES545/solventa-app-pf2/runs/117826856601",
+      "api_url": "https://api.github.com/repos/JUANES545/solventa-app-pf2/check-runs/117826856601",
+      "ci_run_url": "https://github.com/JUANES545/solventa-app-pf2/actions/runs/39178577953",
+      "ci_run_id": 39178577953,
       "evidence": {
-        "title": "Cobertura JVM: 13.22% en líneas",
-        "summary": "Cobertura JVM: 13.22% en líneas\n\n> 🎯 **Objetivo recomendado: 80 % en líneas y ramas.** Referencia de mejora; no bloquea la integración.\n\n| Módulo | Métrica | Cobertura | Cubiertas / total | Pendientes | Frente al objetivo |\n| --- | --- | ---: | ---: | ---: | --- |\n| App | Líneas | **13.22%** | 76 / 575 | 499 | 🟠 A 66.78 pp del objetivo |\n| App | Ramas | **13.91%** | 32 / 230 | 198 | 🟠 A 66.09 pp del objetivo |\n\n### Pruebas JVM\n\n| ✅ Correctas | ❌ Fallidas | ⏭️ Omitidas | Total |\n| ---: | ---: | ---: | ---: |\n| 20 | 0 | 0 | 20 |\n\n**Alcance:** Pruebas JVM. No incluye instrumentación, UI en dispositivo ni dependencias externas.\n\nLos indicadores comparan cada métrica con el objetivo. **pp** = puntos porcentuales.\n\n**Revisión compilada:** [`c337a95569070f38f7d2045b80dce4cd5bfd2c1c`](https://github.com/JUANES545/solventa-app-pf2/commit/c337a95569070f38f7d2045b80dce4cd5bfd2c1c).\n\n[Informe HTML de cobertura](http://localhost:8080/job/solventa-android/job/PR-33/1/artifact/app/build/reports/coverage/unit/html/index.html) · [Pruebas JUnit](http://localhost:8080/job/solventa-android/job/PR-33/1/testReport/)\n"
-      }
+        "title": "Cobertura JVM: 85.04% en líneas",
+        "summary": "Cobertura JVM: 85.04% en líneas\n\n> 🎯 **Objetivo recomendado: 80 % en líneas y ramas.** Referencia de mejora; no bloquea la integración.\n\n| Módulo | Métrica | Cobertura | Cubiertas / total | Pendientes | Frente al objetivo |\n| --- | --- | ---: | ---: | ---: | --- |\n| App | Líneas | **85.04%** | 489 / 575 | 86 | 🟢 Objetivo alcanzado |\n| App | Ramas | **87.83%** | 202 / 230 | 28 | 🟢 Objetivo alcanzado |\n\n### Pruebas JVM\n\n| ✅ Correctas | ❌ Fallidas | ⏭️ Omitidas | Total |\n| ---: | ---: | ---: | ---: |\n| 37 | 0 | 0 | 37 |\n\n**Alcance:** Pruebas JVM. No incluye instrumentación, UI en dispositivo ni dependencias externas.\n\nLos indicadores comparan cada métrica con el objetivo. **pp** = puntos porcentuales.\n\n**Revisión compilada:** [`7ce2028edacdf453c043b14cfdb0271f901bcbb1`](https://github.com/JUANES545/solventa-app-pf2/commit/7ce2028edacdf453c043b14cfdb0271f901bcbb1).\n\n[Informe HTML de cobertura](http://localhost:8080/job/solventa-android/job/PR-36/2/artifact/app/build/reports/coverage/unit/html/index.html) · [Pruebas JUnit](http://localhost:8080/job/solventa-android/job/PR-36/2/testReport/)\n"
+      },
+      "reference_sha": "7ce2028edacdf453c043b14cfdb0271f901bcbb1",
+      "reference_label": "PR #36",
+      "pull_url": "https://github.com/JUANES545/solventa-app-pf2/pull/36",
+      "pull_state": "MERGED"
     },
     {
       "name": "Backend",

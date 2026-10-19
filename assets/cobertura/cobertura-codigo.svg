@@ -29,10 +29,10 @@
 <text x="390" y="854.68" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#475569" text-anchor="middle">1.969 / 2.237 líneas</text>
 <rect x="717" y="367.0" width="96" height="388.0" rx="9" fill="#CBD5E1"/>
 <text x="765" y="343.78" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700" fill="#475569" text-anchor="middle">80 %</text>
-<rect x="837" y="690.895652173913" width="96" height="64.10434782608696" rx="9" fill="#0891B2"/>
-<text x="885" y="667.675652173913" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700" fill="#0F172A" text-anchor="middle">13,22 %</text>
+<rect x="837" y="342.53913043478263" width="96" height="412.46086956521737" rx="9" fill="#0891B2"/>
+<text x="885" y="319.3191304347826" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700" fill="#0F172A" text-anchor="middle">85,04 %</text>
 <text x="825" y="810.42" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" fill="#0F172A" text-anchor="middle">Android</text>
-<text x="825" y="854.68" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#475569" text-anchor="middle">76 / 575 líneas</text>
+<text x="825" y="854.68" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#475569" text-anchor="middle">489 / 575 líneas</text>
 <rect x="1152" y="367.0" width="96" height="388.0" rx="9" fill="#CBD5E1"/>
 <text x="1200" y="343.78" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700" fill="#475569" text-anchor="middle">80 %</text>
 <rect x="1272" y="322.0008442380751" width="96" height="432.9991557619249" rx="9" fill="#0891B2"/>
@@ -40,7 +40,7 @@
 <text x="1260" y="810.42" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" fill="#0F172A" text-anchor="middle">Backend</text>
 <text x="1260" y="854.68" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#475569" text-anchor="middle">4.230 / 4.738 líneas</text>
 <line x1="110" y1="903" x2="1490" y2="903" stroke="#E2E8F0" stroke-width="1"/>
-<text x="110" y="943.86" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" fill="#475569" text-anchor="start">Android: pruebas JVM. Backend: scripts y servicios medidos.</text>
+<text x="110" y="943.86" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" fill="#475569" text-anchor="start">Android: pruebas JVM · PR #36. Backend: scripts y servicios medidos.</text>
 <text x="110" y="981.86" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" fill="#475569" text-anchor="start">El 80 % es un objetivo recomendado, no un requisito de integración.</text>
-<text x="1490" y="1017.22" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#475569" text-anchor="end">Actualizado: 18/10/2026 23:29 UTC</text>
+<text x="1490" y="1017.22" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#475569" text-anchor="end">Actualizado: 19/10/2026 00:07 UTC</text>
 </svg>
