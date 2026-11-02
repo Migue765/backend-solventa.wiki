@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1040" viewBox="0 0 1600 1040" role="img" aria-labelledby="title desc">
 <title id="title">Cobertura de código de Solventa</title>
-<desc id="desc">Cobertura de líneas: Web 90,03 %, Android 77,11 % y Backend 90,33 %. Objetivo recomendado: 80 %. Semana del 19 al 25 de octubre de 2026 en Colombia. Código integrado en develop; no acredita producción.</desc>
+<desc id="desc">Cobertura de líneas: Web 89,86 %, Android 97,56 % y Backend 90,14 %. Objetivo recomendado: 80 %. Corte del 1 de noviembre de 2026 en Colombia. Código integrado en develop; no acredita producción.</desc>
 <rect width="1600" height="1040" fill="white" />
 <text x="110" y="75.5" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="700" fill="#0891B2" text-anchor="start">SOLVENTA</text>
 <text x="110" y="142.36" font-family="Segoe UI,Arial,sans-serif" font-size="48" font-weight="700" fill="#0F172A" text-anchor="start">Cobertura de código</text>
@@ -23,24 +23,24 @@
 <text x="136" y="274.86" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" fill="#475569" text-anchor="end">100 %</text>
 <rect x="282" y="367.0" width="96" height="388.0" rx="9" fill="#CBD5E1" />
 <text x="330" y="343.78" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700" fill="#475569" text-anchor="middle">80 %</text>
-<rect x="402" y="318.35739107190585" width="96" height="436.64260892809415" rx="9" fill="#0891B2" />
-<text x="450" y="295.1373910719059" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700" fill="#0F172A" text-anchor="middle">90,03 %</text>
+<rect x="402" y="319.1694431223227" width="96" height="435.8305568776773" rx="9" fill="#0891B2" />
+<text x="450" y="295.9494431223227" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700" fill="#0F172A" text-anchor="middle">89,86 %</text>
 <text x="390" y="810.42" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" fill="#0F172A" text-anchor="middle">Web</text>
-<text x="390" y="854.68" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#475569" text-anchor="middle">3.368 / 3.741 líneas</text>
+<text x="390" y="854.68" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#475569" text-anchor="middle">3.776 / 4.202 líneas</text>
 <rect x="717" y="367.0" width="96" height="388.0" rx="9" fill="#CBD5E1" />
 <text x="765" y="343.78" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700" fill="#475569" text-anchor="middle">80 %</text>
-<rect x="837" y="380.99617773530815" width="96" height="374.00382226469185" rx="9" fill="#B45309" />
-<text x="885" y="357.7761777353081" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700" fill="#0F172A" text-anchor="middle">77,11 %</text>
+<rect x="837" y="281.81232091690543" width="96" height="473.18767908309457" rx="9" fill="#0891B2" />
+<text x="885" y="258.59232091690546" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700" fill="#0F172A" text-anchor="middle">97,56 %</text>
 <text x="825" y="810.42" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" fill="#0F172A" text-anchor="middle">Android</text>
-<text x="825" y="854.68" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#475569" text-anchor="middle">1.614 / 2.093 líneas</text>
+<text x="825" y="854.68" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#475569" text-anchor="middle">2.043 / 2.094 líneas</text>
 <rect x="1152" y="367.0" width="96" height="388.0" rx="9" fill="#CBD5E1" />
 <text x="1200" y="343.78" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700" fill="#475569" text-anchor="middle">80 %</text>
-<rect x="1272" y="316.8777982617856" width="96" height="438.1222017382144" rx="9" fill="#0891B2" />
-<text x="1320" y="293.6577982617856" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700" fill="#0F172A" text-anchor="middle">90,33 %</text>
+<rect x="1272" y="317.82439398925084" width="96" height="437.17560601074916" rx="9" fill="#0891B2" />
+<text x="1320" y="294.60439398925087" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700" fill="#0F172A" text-anchor="middle">90,14 %</text>
 <text x="1260" y="810.42" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" fill="#0F172A" text-anchor="middle">Backend</text>
-<text x="1260" y="854.68" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#475569" text-anchor="middle">6.860 / 7.594 líneas</text>
+<text x="1260" y="854.68" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#475569" text-anchor="middle">8.218 / 9.117 líneas</text>
 <line x1="110" y1="903" x2="1490" y2="903" stroke="#E2E8F0" stroke-width="1" />
-<text x="110" y="943.86" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" fill="#475569" text-anchor="start">Android: pruebas JVM; brecha de 2,89 pp. Backend: scripts y servicios medidos.</text>
-<text x="110" y="981.86" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" fill="#475569" text-anchor="start">Semana: 19–25 oct 2026 (Colombia). Corte de develop; no acredita producción.</text>
-<text x="1490" y="1017.22" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#475569" text-anchor="end">Mediciones: 25/10/2026 (Colombia) · Objetivo recomendado: 80 %</text>
+<text x="110" y="943.86" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" fill="#475569" text-anchor="start">Android: pruebas JVM. Backend: total ponderado de scripts y servicios medidos.</text>
+<text x="110" y="981.86" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" fill="#475569" text-anchor="start">Cierre del Sprint 2 · Revisiones integradas en develop · Evidencia de CI</text>
+<text x="1490" y="1017.22" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#475569" text-anchor="end">Mediciones: 01/11/2026 (Colombia) · Objetivo recomendado: 80 %</text>
 </svg>

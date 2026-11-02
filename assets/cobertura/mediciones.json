@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-10-26T02:59:42+00:00",
+  "updated_at": "2026-11-02T01:17:16+00:00",
   "period": {
-    "start": "2026-10-19",
-    "end": "2026-10-25",
+    "start": "2026-10-26",
+    "end": "2026-11-01",
     "timezone": "America/Bogota"
   },
   "metric": "line_coverage",
@@ -10,28 +10,28 @@
   "aggregation": "sum(covered_lines) / sum(measured_lines)",
   "scope": "Checks de revisiones integradas en develop; no acreditan el estado de produccion.",
   "previous_cut": {
-    "updated_at": "2026-10-19T00:07:28+00:00",
+    "updated_at": "2026-10-26T02:59:42+00:00",
     "repositories": [
       {
         "name": "Web",
-        "covered": 1969,
-        "total": 2237,
-        "percentage": 88.02,
-        "check_url": "https://github.com/JazminCorAndes/solventa-web-pf2/runs/117816470607"
+        "covered": 3368,
+        "total": 3741,
+        "percentage": 90.03,
+        "check_url": "https://github.com/JazminCorAndes/solventa-web-pf2/runs/121357865651"
       },
       {
         "name": "Android",
-        "covered": 489,
-        "total": 575,
-        "percentage": 85.04,
-        "check_url": "https://github.com/JUANES545/solventa-app-pf2/runs/117826856601"
+        "covered": 1614,
+        "total": 2093,
+        "percentage": 77.11,
+        "check_url": "https://github.com/JUANES545/solventa-app-pf2/runs/121332368999"
       },
       {
         "name": "Backend",
-        "covered": 4230,
-        "total": 4738,
-        "percentage": 89.28,
-        "check_url": "https://github.com/Migue765/backend-solventa/runs/117813730857"
+        "covered": 6860,
+        "total": 7594,
+        "percentage": 90.33,
+        "check_url": "https://github.com/Migue765/backend-solventa/runs/121356382854"
       }
     ]
   },
@@ -40,59 +40,59 @@
       "name": "Web",
       "repository": "JazminCorAndes/solventa-web-pf2",
       "branch": "develop",
-      "source_sha": "065cd84ffea13ff8cb1b3b82e93105e96060f181",
-      "reference_sha": "f5831d8a61396541cfd6ea17b1345921d1717ba7",
-      "tree_sha": "c815a49c0c0f5dba8473ad23f5d9eb91ae596509",
+      "source_sha": "c4df1b5bb7c6111377aedc896f33ffbfa310e266",
+      "reference_sha": "5a8bea37261c4ce2a209bcab9a0c8545fba17b11",
+      "tree_sha": "59a4dc21f877581f3327de14ceb4ea90141027e6",
       "tree_matches_reference": true,
-      "covered": 3368,
-      "total": 3741,
-      "percentage": 90.03,
+      "covered": 3776,
+      "total": 4202,
+      "percentage": 89.86,
       "branches": {
-        "covered": 2301,
-        "total": 2614,
-        "percentage": 88.03
+        "covered": 2649,
+        "total": 3011,
+        "percentage": 87.98
       },
       "modules": [
         {
           "name": "Web",
           "lines": {
-            "covered": 3368,
-            "total": 3741,
-            "percentage": 90.03
+            "covered": 3776,
+            "total": 4202,
+            "percentage": 89.86
           },
           "branches": {
-            "covered": 2301,
-            "total": 2614,
-            "percentage": 88.03
+            "covered": 2649,
+            "total": 3011,
+            "percentage": 87.98
           }
         }
       ],
       "tests": {
-        "passed": 843,
+        "passed": 883,
         "failed": 0,
         "skipped": 0,
-        "total": 843
+        "total": 883
       },
-      "check_id": 121357865651,
+      "check_id": 125034045137,
       "check_app_id": 5277435,
-      "check_url": "https://github.com/JazminCorAndes/solventa-web-pf2/runs/121357865651",
-      "api_url": "https://api.github.com/repos/JazminCorAndes/solventa-web-pf2/check-runs/121357865651",
-      "measured_at": "2026-10-26T01:49:44Z",
-      "measured_at_colombia": "2026-10-25T20:49:44-05:00",
+      "check_url": "https://github.com/JazminCorAndes/solventa-web-pf2/runs/125034045137",
+      "api_url": "https://api.github.com/repos/JazminCorAndes/solventa-web-pf2/check-runs/125034045137",
+      "measured_at": "2026-11-02T00:44:16Z",
+      "measured_at_colombia": "2026-11-01T19:44:16-05:00",
       "jenkins_validation": {
-        "check_id": 121357767673,
-        "url": "https://github.com/JazminCorAndes/solventa-web-pf2/runs/121357767673",
+        "check_id": 125033926385,
+        "url": "https://github.com/JazminCorAndes/solventa-web-pf2/runs/125033926385",
         "conclusion": "success"
       },
-      "ci_run_id": 40252849911,
-      "ci_run_url": "https://github.com/JazminCorAndes/solventa-web-pf2/actions/runs/40252849911",
+      "ci_run_id": 41367419007,
+      "ci_run_url": "https://github.com/JazminCorAndes/solventa-web-pf2/actions/runs/41367419007",
       "ci_conclusion": "success",
-      "pull_url": "https://github.com/JazminCorAndes/solventa-web-pf2/pull/62",
-      "merged_at": "2026-10-26T01:49:56Z",
+      "pull_url": "https://github.com/JazminCorAndes/solventa-web-pf2/pull/74",
+      "merged_at": "2026-11-02T00:44:46Z",
       "evidence": {
-        "title": "Cobertura web: 90.03% en líneas",
-        "summary_sha256": "9265b17c0637432ae61999773e1e2c708fe30490ac7377d832fe5f9365f127f5",
-        "summary_tables": "Cobertura web: 90.03% en líneas\n\n> 🎯 **Objetivo recomendado: 80 % en líneas y ramas.** Referencia de mejora; no bloquea la integración.\n\n| Módulo | Métrica | Cobertura | Cubiertas / total | Pendientes | Frente al objetivo |\n| --- | --- | ---: | ---: | ---: | --- |\n| Web | Líneas | **90.03%** | 3368 / 3741 | 373 | 🟢 Objetivo alcanzado |\n| Web | Ramas | **88.03%** | 2301 / 2614 | 313 | 🟢 Objetivo alcanzado |\n\n### Pruebas\n\n| ✅ Correctas | ❌ Fallidas | ⏭️ Omitidas | Total |\n| ---: | ---: | ---: | ---: |\n| 843 | 0 | 0 | 843 |\n",
+        "title": "Cobertura web: 89.86% en líneas",
+        "summary_sha256": "f2737ca08ed43a467721be82616e4ce580aebc37111b2a59f7210ea49c7d434a",
+        "summary_tables": "Cobertura web: 89.86% en líneas\n\n> 🎯 **Objetivo recomendado: 80 % en líneas y ramas.** Referencia de mejora; no bloquea la integración.\n\n| Módulo | Métrica | Cobertura | Cubiertas / total | Pendientes | Frente al objetivo |\n| --- | --- | ---: | ---: | ---: | --- |\n| Web | Líneas | **89.86%** | 3776 / 4202 | 426 | 🟢 Objetivo alcanzado |\n| Web | Ramas | **87.98%** | 2649 / 3011 | 362 | 🟢 Objetivo alcanzado |\n\n### Pruebas\n\n| ✅ Correctas | ❌ Fallidas | ⏭️ Omitidas | Total |\n| ---: | ---: | ---: | ---: |\n| 883 | 0 | 0 | 883 |\n",
         "note": "Extracto de tablas. El check enlazado conserva el resumen original."
       }
     },
@@ -100,59 +100,59 @@
       "name": "Android",
       "repository": "JUANES545/solventa-app-pf2",
       "branch": "develop",
-      "source_sha": "4218850585c6069d7fc631fe2bb7755ef16ffdf5",
-      "reference_sha": "04047e3cca6603fb0ed4b734d060e863ee5ec5b7",
-      "tree_sha": "cefe21389979201a20582c5b56a9ae3ae6f18a26",
+      "source_sha": "b41c07541768b6ac26d1b2bf00bc5bdc045f71fb",
+      "reference_sha": "855a47ba39185f3ccafcbcc164561b8c795f4a42",
+      "tree_sha": "f8ae0af04c0a7fca51ca3aa8b8b59c6f89c6d260",
       "tree_matches_reference": true,
-      "covered": 1614,
-      "total": 2093,
-      "percentage": 77.11,
+      "covered": 2043,
+      "total": 2094,
+      "percentage": 97.56,
       "branches": {
-        "covered": 927,
-        "total": 1364,
-        "percentage": 67.96
+        "covered": 1223,
+        "total": 1360,
+        "percentage": 89.93
       },
       "modules": [
         {
           "name": "App",
           "lines": {
-            "covered": 1614,
-            "total": 2093,
-            "percentage": 77.11
+            "covered": 2043,
+            "total": 2094,
+            "percentage": 97.56
           },
           "branches": {
-            "covered": 927,
-            "total": 1364,
-            "percentage": 67.96
+            "covered": 1223,
+            "total": 1360,
+            "percentage": 89.93
           }
         }
       ],
       "tests": {
-        "passed": 204,
+        "passed": 256,
         "failed": 0,
         "skipped": 1,
-        "total": 205
+        "total": 257
       },
-      "check_id": 121332368999,
+      "check_id": 125037571701,
       "check_app_id": 5247357,
-      "check_url": "https://github.com/JUANES545/solventa-app-pf2/runs/121332368999",
-      "api_url": "https://api.github.com/repos/JUANES545/solventa-app-pf2/check-runs/121332368999",
-      "measured_at": "2026-10-26T00:10:35Z",
-      "measured_at_colombia": "2026-10-25T19:10:35-05:00",
+      "check_url": "https://github.com/JUANES545/solventa-app-pf2/runs/125037571701",
+      "api_url": "https://api.github.com/repos/JUANES545/solventa-app-pf2/check-runs/125037571701",
+      "measured_at": "2026-11-02T01:05:33Z",
+      "measured_at_colombia": "2026-11-01T20:05:33-05:00",
       "jenkins_validation": {
-        "check_id": 121332339681,
-        "url": "https://github.com/JUANES545/solventa-app-pf2/runs/121332339681",
+        "check_id": 125037541825,
+        "url": "https://github.com/JUANES545/solventa-app-pf2/runs/125037541825",
         "conclusion": "success"
       },
-      "ci_run_id": 40247320253,
-      "ci_run_url": "https://github.com/JUANES545/solventa-app-pf2/actions/runs/40247320253",
+      "ci_run_id": 41369525086,
+      "ci_run_url": "https://github.com/JUANES545/solventa-app-pf2/actions/runs/41369525086",
       "ci_conclusion": "success",
-      "pull_url": "https://github.com/JUANES545/solventa-app-pf2/pull/47",
-      "merged_at": "2026-10-26T00:12:42Z",
+      "pull_url": "https://github.com/JUANES545/solventa-app-pf2/pull/54",
+      "merged_at": "2026-11-02T01:13:40Z",
       "evidence": {
-        "title": "Cobertura JVM: 77.11% en líneas",
-        "summary_sha256": "e7b473ef83d7e591eb07f8bf8ce3bd7278a860866c49f420ddc2a259bb68de86",
-        "summary_tables": "Cobertura JVM: 77.11% en líneas\n\n> 🎯 **Objetivo recomendado: 80 % en líneas y ramas.** Referencia de mejora; no bloquea la integración.\n\n| Módulo | Métrica | Cobertura | Cubiertas / total | Pendientes | Frente al objetivo |\n| --- | --- | ---: | ---: | ---: | --- |\n| App | Líneas | **77.11%** | 1614 / 2093 | 479 | 🟠 A 2.89 pp del objetivo |\n| App | Ramas | **67.96%** | 927 / 1364 | 437 | 🟠 A 12.04 pp del objetivo |\n\n### Pruebas JVM\n\n| ✅ Correctas | ❌ Fallidas | ⏭️ Omitidas | Total |\n| ---: | ---: | ---: | ---: |\n| 204 | 0 | 1 | 205 |\n",
+        "title": "Cobertura JVM: 97.56% en líneas",
+        "summary_sha256": "eb8487b022b646abd1381f488ef19ca4f4203fe1c5c9c19a0d72781ec1cebd4f",
+        "summary_tables": "Cobertura JVM: 97.56% en líneas\n\n> 🎯 **Objetivo recomendado: 80 % en líneas y ramas.** Referencia de mejora; no bloquea la integración.\n\n| Módulo | Métrica | Cobertura | Cubiertas / total | Pendientes | Frente al objetivo |\n| --- | --- | ---: | ---: | ---: | --- |\n| App | Líneas | **97.56%** | 2043 / 2094 | 51 | 🟢 Objetivo alcanzado |\n| App | Ramas | **89.93%** | 1223 / 1360 | 137 | 🟢 Objetivo alcanzado |\n\n### Pruebas JVM\n\n| ✅ Correctas | ❌ Fallidas | ⏭️ Omitidas | Total |\n| ---: | ---: | ---: | ---: |\n| 256 | 0 | 1 | 257 |\n",
         "note": "Extracto de tablas. El check enlazado conserva el resumen original."
       }
     },
@@ -160,17 +160,17 @@
       "name": "Backend",
       "repository": "Migue765/backend-solventa",
       "branch": "develop",
-      "source_sha": "74fe8bc72db1da1dca407a677a0876aa78ee4dba",
-      "reference_sha": "761d64ec7d0663ccc4de8634f6f844332b0ad452",
-      "tree_sha": "ff7cacf0c76bb73910880fbe759a421a2992f5a3",
+      "source_sha": "ad18a034955db4429f5d151e21ab5ffe6555824c",
+      "reference_sha": "4e0b7155dffccab53fc822988334c1e4bf1c33ff",
+      "tree_sha": "286d69fe176daa049d5832772ccadfb23a591a9d",
       "tree_matches_reference": true,
-      "covered": 6860,
-      "total": 7594,
-      "percentage": 90.33,
+      "covered": 8218,
+      "total": 9117,
+      "percentage": 90.14,
       "branches": {
-        "covered": 978,
-        "total": 1300,
-        "percentage": 75.23
+        "covered": 1178,
+        "total": 1616,
+        "percentage": 72.9
       },
       "modules": [
         {
@@ -202,53 +202,53 @@
         {
           "name": "bff-web",
           "lines": {
-            "covered": 1668,
-            "total": 1933,
-            "percentage": 86.29
+            "covered": 2078,
+            "total": 2431,
+            "percentage": 85.48
           },
           "branches": {
-            "covered": 215,
-            "total": 284,
-            "percentage": 75.7
+            "covered": 262,
+            "total": 376,
+            "percentage": 69.68
           }
         },
         {
           "name": "cotizacion",
           "lines": {
-            "covered": 2102,
-            "total": 2332,
-            "percentage": 90.14
+            "covered": 2498,
+            "total": 2742,
+            "percentage": 91.1
           },
           "branches": {
-            "covered": 278,
-            "total": 414,
-            "percentage": 67.15
+            "covered": 340,
+            "total": 496,
+            "percentage": 68.55
           }
         },
         {
           "name": "identidad",
           "lines": {
-            "covered": 1591,
-            "total": 1659,
-            "percentage": 95.9
+            "covered": 1607,
+            "total": 1676,
+            "percentage": 95.88
           },
           "branches": {
-            "covered": 236,
-            "total": 282,
-            "percentage": 83.69
+            "covered": 241,
+            "total": 288,
+            "percentage": 83.68
           }
         },
         {
           "name": "perfilamiento",
           "lines": {
-            "covered": 483,
-            "total": 540,
-            "percentage": 89.44
+            "covered": 1019,
+            "total": 1138,
+            "percentage": 89.54
           },
           "branches": {
-            "covered": 55,
-            "total": 70,
-            "percentage": 78.57
+            "covered": 141,
+            "total": 206,
+            "percentage": 68.45
           }
         },
         {
@@ -266,31 +266,31 @@
         }
       ],
       "tests": {
-        "passed": 1345,
+        "passed": 1451,
         "failed": 0,
         "skipped": 3,
-        "total": 1348
+        "total": 1454
       },
-      "check_id": 121356382854,
+      "check_id": 125032028469,
       "check_app_id": 5278678,
-      "check_url": "https://github.com/Migue765/backend-solventa/runs/121356382854",
-      "api_url": "https://api.github.com/repos/Migue765/backend-solventa/check-runs/121356382854",
-      "measured_at": "2026-10-26T01:47:57Z",
-      "measured_at_colombia": "2026-10-25T20:47:57-05:00",
+      "check_url": "https://github.com/Migue765/backend-solventa/runs/125032028469",
+      "api_url": "https://api.github.com/repos/Migue765/backend-solventa/check-runs/125032028469",
+      "measured_at": "2026-11-02T00:42:17Z",
+      "measured_at_colombia": "2026-11-01T19:42:17-05:00",
       "jenkins_validation": {
-        "check_id": 121356014014,
-        "url": "https://github.com/Migue765/backend-solventa/runs/121356014014",
+        "check_id": 125031572361,
+        "url": "https://github.com/Migue765/backend-solventa/runs/125031572361",
         "conclusion": "success"
       },
-      "ci_run_id": 40252324848,
-      "ci_run_url": "https://github.com/Migue765/backend-solventa/actions/runs/40252324848",
+      "ci_run_id": 41367237114,
+      "ci_run_url": "https://github.com/Migue765/backend-solventa/actions/runs/41367237114",
       "ci_conclusion": "success",
-      "pull_url": "https://github.com/Migue765/backend-solventa/pull/62",
-      "merged_at": "2026-10-26T01:48:17Z",
+      "pull_url": "https://github.com/Migue765/backend-solventa/pull/76",
+      "merged_at": "2026-11-02T00:46:18Z",
       "evidence": {
         "title": "Cobertura por servicio",
-        "summary_sha256": "2cba16be5f9386f38c28cb7beae04ef738109f91adf775ccebe286280e009844",
-        "summary_tables": "Cobertura por servicio\n\n> 🎯 **Objetivo recomendado: 80 % en líneas y ramas.** Referencia de mejora; no bloquea la integración.\n\n| Módulo | Métrica | Cobertura | Cubiertas / total | Pendientes | Frente al objetivo |\n| --- | --- | ---: | ---: | ---: | --- |\n| Scripts | Líneas | **78.70%** | 266 / 338 | 72 | 🟠 A 1.30 pp del objetivo |\n| Scripts | Ramas | **73.85%** | 96 / 130 | 34 | 🟠 A 6.15 pp del objetivo |\n| bff-movil | Líneas | **94.07%** | 571 / 607 | 36 | 🟢 Objetivo alcanzado |\n| bff-movil | Ramas | **80.68%** | 71 / 88 | 17 | 🟢 Objetivo alcanzado |\n| bff-web | Líneas | **86.29%** | 1668 / 1933 | 265 | 🟢 Objetivo alcanzado |\n| bff-web | Ramas | **75.70%** | 215 / 284 | 69 | 🟠 A 4.30 pp del objetivo |\n| cotizacion | Líneas | **90.14%** | 2102 / 2332 | 230 | 🟢 Objetivo alcanzado |\n| cotizacion | Ramas | **67.15%** | 278 / 414 | 136 | 🟠 A 12.85 pp del objetivo |\n| identidad | Líneas | **95.90%** | 1591 / 1659 | 68 | 🟢 Objetivo alcanzado |\n| identidad | Ramas | **83.69%** | 236 / 282 | 46 | 🟢 Objetivo alcanzado |\n| perfilamiento | Líneas | **89.44%** | 483 / 540 | 57 | 🟢 Objetivo alcanzado |\n| perfilamiento | Ramas | **78.57%** | 55 / 70 | 15 | 🟠 A 1.43 pp del objetivo |\n| polizas | Líneas | **96.76%** | 179 / 185 | 6 | 🟢 Objetivo alcanzado |\n| polizas | Ramas | **84.38%** | 27 / 32 | 5 | 🟢 Objetivo alcanzado |\n\n### Pruebas\n\n| ✅ Correctas | ❌ Fallidas | ⏭️ Omitidas | Total |\n| ---: | ---: | ---: | ---: |\n| 1345 | 0 | 3 | 1348 |\n",
+        "summary_sha256": "99025e87daa0910950d980fcc8ee951d540dac168dd52f39fe35eb9b7cec0122",
+        "summary_tables": "Cobertura por servicio\n\n> 🎯 **Objetivo recomendado: 80 % en líneas y ramas.** Referencia de mejora; no bloquea la integración.\n\n| Módulo | Métrica | Cobertura | Cubiertas / total | Pendientes | Frente al objetivo |\n| --- | --- | ---: | ---: | ---: | --- |\n| Scripts | Líneas | **78.70%** | 266 / 338 | 72 | 🟠 A 1.30 pp del objetivo |\n| Scripts | Ramas | **73.85%** | 96 / 130 | 34 | 🟠 A 6.15 pp del objetivo |\n| bff-movil | Líneas | **94.07%** | 571 / 607 | 36 | 🟢 Objetivo alcanzado |\n| bff-movil | Ramas | **80.68%** | 71 / 88 | 17 | 🟢 Objetivo alcanzado |\n| bff-web | Líneas | **85.48%** | 2078 / 2431 | 353 | 🟢 Objetivo alcanzado |\n| bff-web | Ramas | **69.68%** | 262 / 376 | 114 | 🟠 A 10.32 pp del objetivo |\n| cotizacion | Líneas | **91.10%** | 2498 / 2742 | 244 | 🟢 Objetivo alcanzado |\n| cotizacion | Ramas | **68.55%** | 340 / 496 | 156 | 🟠 A 11.45 pp del objetivo |\n| identidad | Líneas | **95.88%** | 1607 / 1676 | 69 | 🟢 Objetivo alcanzado |\n| identidad | Ramas | **83.68%** | 241 / 288 | 47 | 🟢 Objetivo alcanzado |\n| perfilamiento | Líneas | **89.54%** | 1019 / 1138 | 119 | 🟢 Objetivo alcanzado |\n| perfilamiento | Ramas | **68.45%** | 141 / 206 | 65 | 🟠 A 11.55 pp del objetivo |\n| polizas | Líneas | **96.76%** | 179 / 185 | 6 | 🟢 Objetivo alcanzado |\n| polizas | Ramas | **84.38%** | 27 / 32 | 5 | 🟢 Objetivo alcanzado |\n\n### Pruebas\n\n| ✅ Correctas | ❌ Fallidas | ⏭️ Omitidas | Total |\n| ---: | ---: | ---: | ---: |\n| 1451 | 0 | 3 | 1454 |\n",
         "note": "Extracto de tablas. El check enlazado conserva el resumen original."
       }
     }
