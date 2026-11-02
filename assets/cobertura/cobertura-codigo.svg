@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1040" viewBox="0 0 1600 1040" role="img" aria-labelledby="title desc">
 <title id="title">Cobertura de código de Solventa</title>
-<desc id="desc">Cobertura de líneas: Web 89,86 %, Android 97,56 % y Backend 90,14 %. Objetivo recomendado: 80 %. Corte del 1 de noviembre de 2026 en Colombia. Código integrado en develop; no acredita producción.</desc>
+<desc id="desc">Cobertura de líneas: Web 89,86 %, Android JVM 97,56 % y Backend 90,61 %. Objetivo recomendado: 80 %. Corte del 1 de noviembre de 2026 en Colombia. Revisiones integradas; no acredita producción ni cobertura E2E.</desc>
 <rect width="1600" height="1040" fill="white" />
 <text x="110" y="75.5" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="700" fill="#0891B2" text-anchor="start">SOLVENTA</text>
 <text x="110" y="142.36" font-family="Segoe UI,Arial,sans-serif" font-size="48" font-weight="700" fill="#0F172A" text-anchor="start">Cobertura de código</text>
@@ -31,14 +31,14 @@
 <text x="765" y="343.78" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700" fill="#475569" text-anchor="middle">80 %</text>
 <rect x="837" y="281.81232091690543" width="96" height="473.18767908309457" rx="9" fill="#0891B2" />
 <text x="885" y="258.59232091690546" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700" fill="#0F172A" text-anchor="middle">97,56 %</text>
-<text x="825" y="810.42" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" fill="#0F172A" text-anchor="middle">Android</text>
+<text x="825" y="810.42" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" fill="#0F172A" text-anchor="middle">Android JVM</text>
 <text x="825" y="854.68" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#475569" text-anchor="middle">2.043 / 2.094 líneas</text>
 <rect x="1152" y="367.0" width="96" height="388.0" rx="9" fill="#CBD5E1" />
 <text x="1200" y="343.78" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700" fill="#475569" text-anchor="middle">80 %</text>
-<rect x="1272" y="317.82439398925084" width="96" height="437.17560601074916" rx="9" fill="#0891B2" />
-<text x="1320" y="294.60439398925087" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700" fill="#0F172A" text-anchor="middle">90,14 %</text>
+<rect x="1272" y="315.5374384236453" width="96" height="439.4625615763547" rx="9" fill="#0891B2" />
+<text x="1320" y="292.3174384236453" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700" fill="#0F172A" text-anchor="middle">90,61 %</text>
 <text x="1260" y="810.42" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" fill="#0F172A" text-anchor="middle">Backend</text>
-<text x="1260" y="854.68" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#475569" text-anchor="middle">8.218 / 9.117 líneas</text>
+<text x="1260" y="854.68" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#475569" text-anchor="middle">9.197 / 10.150 líneas</text>
 <line x1="110" y1="903" x2="1490" y2="903" stroke="#E2E8F0" stroke-width="1" />
 <text x="110" y="943.86" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" fill="#475569" text-anchor="start">Android: pruebas JVM. Backend: total ponderado de scripts y servicios medidos.</text>
 <text x="110" y="981.86" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" fill="#475569" text-anchor="start">Cierre del Sprint 2 · Revisiones integradas en develop · Evidencia de CI</text>
