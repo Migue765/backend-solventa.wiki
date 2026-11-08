@@ -16,3 +16,7 @@ Perfilamiento y los demás servicios previstos se relacionan con su estado en [H
 ### 3. Calidad
 
 [Cobertura de código](Cobertura-de-codigo)
+
+### 4. Avances
+
+[VIDEOS avance Sprint 3](Videos-avance-Sprint-3)

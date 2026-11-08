@@ -11,6 +11,7 @@ Solventa es una aseguradora digital, orientada a ofrecer seguros desde canales w
    3. [API BFF WEB](API-BFF-WEB)
    4. [API BFF MOVIL](API-BFF-MOVIL)
 3. [Cobertura de código](Cobertura-de-codigo)
+4. [VIDEOS avance Sprint 3](Videos-avance-Sprint-3)
 
 Cada página de servicio contiene el contrato de sus solicitudes HTTP, validaciones, respuestas, errores y diagramas de secuencia. Los dos cuerpos de `/oauth/token` tienen secuencias independientes.
 
