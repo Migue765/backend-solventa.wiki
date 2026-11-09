@@ -4,7 +4,7 @@ Cobertura de líneas de **Web, Android y Backend** de Solventa frente al objetiv
 
 **Corte:** semana 1 del Sprint 3, 8 de noviembre de 2026, hora de Colombia (UTC-5).
 
-**Última medición:** 08/11/2026 19:25 en Colombia; 09/11/2026 00:25 UTC.
+**Última medición:** 08/11/2026 19:25 en Colombia; 08/11/2026 00:25 UTC.
 
 ![Cobertura de líneas de Solventa: Web 92,26 %, Android JVM 85,11 % y Backend 87,46 %, frente al objetivo recomendado del 80 %](https://raw.githubusercontent.com/wiki/Migue765/backend-solventa/assets/cobertura/cobertura-codigo.png?corte=2026-11-08-s3s1)
 
