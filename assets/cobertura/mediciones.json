@@ -1,77 +1,5638 @@
 {
-  "updated_at": "2026-11-09T00:25:14Z",
+  "updated_at": "2026-11-15T21:28:51-05:00",
   "period": {
-    "start": "2026-11-02",
-    "end": "2026-11-08",
+    "start": "2026-11-09",
+    "end": "2026-11-15",
     "timezone": "America/Bogota"
   },
   "metric": "line_coverage",
   "target_percent": 80,
-  "scope": "Revisiones medidas por Jenkins e integradas en develop. No acredita despliegue, produccion ni cobertura E2E.",
-  "previous_cut": {
-    "date": "2026-11-01",
-    "repositories": [
-      {"name": "Web", "covered": 4743, "total": 5157, "percentage": 91.97},
-      {"name": "Android", "covered": 2043, "total": 2094, "percentage": 97.56},
-      {"name": "Backend", "covered": 9441, "total": 10419, "percentage": 90.61}
-    ]
-  },
+  "scope": "Mediciones LOCALES independientes sobre revisiones publicadas e integradas; no son los resultados de Jenkins.",
   "repositories": [
     {
+      "key": "web",
       "name": "Web",
       "repository": "JazminCorAndes/solventa-web-pf2",
-      "source_sha": "bd327510c57402acac6379c9377d555447ff80f5",
-      "reference_sha": "bd327510c57402acac6379c9377d555447ff80f5",
-      "covered": 5400,
-      "total": 5853,
-      "percentage": 92.26,
-      "branches": {"covered": 4001, "total": 4470, "percentage": 89.51},
-      "tests": {"passed": 1263, "failed": 0, "skipped": 0, "total": 1263},
-      "cypress_ui_tests": {"passed": 59, "failed": 0, "skipped": 0, "total": 59, "included_in_coverage": false},
-      "check_id": 128911426901,
-      "check_url": "https://github.com/JazminCorAndes/solventa-web-pf2/runs/128911426901",
-      "measured_at": "2026-11-09T00:25:14Z"
+      "source_sha": "e8b0a90d73889395fabdcdb2b3cf534cfd49cf19",
+      "tree_sha": "7660bb58c1377180684cff5ccfac9d29e199984c",
+      "measurement_kind": "local",
+      "scope": "Angular/Vitest V8. No incluye Cypress ni servicios externos.",
+      "command": "pnpm exec ng test --watch=false --coverage --reporters=junit --output-file=reports/unit-tests.xml",
+      "counters": [
+        6510,
+        7074,
+        4771,
+        5423
+      ],
+      "tests": {
+        "total": 1443,
+        "failed": 0,
+        "skipped": 0,
+        "passed": 1443
+      },
+      "modules": [
+        {
+          "name": "Web",
+          "counters": [
+            6510,
+            7074,
+            4771,
+            5423
+          ],
+          "files": 150,
+          "source": "coverage/solventa-web-pf2/cobertura-coverage.xml",
+          "sha256": "96acf2214e4f04fd6430df0a8c220e22a85a777f2fff0db978f0ad6d9189ed18"
+        }
+      ],
+      "files": [
+        {
+          "path": ".github/scripts/pages-source.cjs",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": ".github/scripts/verified-backport.cjs",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "Jenkinsfile",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "eslint.config.mjs",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "infra/jenkins/comment-policy.groovy",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "infra/jenkins/configure-comment-trigger.groovy",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "infra/jenkins/configure-reporting.groovy",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "infra/jenkins/configure-web.groovy",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "infra/jenkins/shared-agent-lifecycle.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "infra/jenkins/shared-agent-reconnect.groovy",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "public/assets/i18n/en.json",
+          "counters": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "public/assets/i18n/es.json",
+          "counters": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "scripts/ci_summary.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "scripts/coverage_summary.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "scripts/prepare-frontend-artifact.cjs",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "scripts/prepare-pages.cjs",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "scripts/verify-ci-toolchain.cjs",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "src/app/app.config.ts",
+          "counters": [
+            3,
+            6,
+            9,
+            18
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "src/app/app.html",
+          "counters": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/app.routes.ts",
+          "counters": [
+            19,
+            49,
+            0,
+            0
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "src/app/app.ts",
+          "counters": [
+            2,
+            2,
+            9,
+            10
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/advisor-exceptions/advisor-exceptions.gateway.ts",
+          "counters": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/advisor-exceptions/advisor-exceptions.models.ts",
+          "counters": [
+            4,
+            4,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/advisor-profiling/advisor-profiling-storage.service.ts",
+          "counters": [
+            17,
+            17,
+            17,
+            17
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/advisor-profiling/advisor-profiling.gateway.ts",
+          "counters": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/advisor-profiling/advisor-profiling.models.ts",
+          "counters": [
+            4,
+            4,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/advisor-profiling/advisor-profiling.service.ts",
+          "counters": [
+            33,
+            34,
+            31,
+            32
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/auth/auth-storage.service.ts",
+          "counters": [
+            20,
+            23,
+            31,
+            36
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/auth/auth.errors.ts",
+          "counters": [
+            28,
+            28,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/auth/auth.gateway.ts",
+          "counters": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/auth/auth.guards.ts",
+          "counters": [
+            30,
+            34,
+            38,
+            44
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/auth/auth.interceptor.ts",
+          "counters": [
+            26,
+            28,
+            19,
+            24
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/auth/auth.models.ts",
+          "counters": [
+            2,
+            2,
+            5,
+            5
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/auth/auth.service.ts",
+          "counters": [
+            76,
+            81,
+            51,
+            54
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/auth/auth.testing.ts",
+          "counters": [
+            21,
+            22,
+            1,
+            1
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/claims/claim-evidence-file.ts",
+          "counters": [
+            44,
+            46,
+            42,
+            44
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/claims/claim-evidence-storage.service.ts",
+          "counters": [
+            18,
+            19,
+            28,
+            31
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/claims/claim-evidence.models.ts",
+          "counters": [
+            5,
+            5,
+            1,
+            1
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/claims/claim-evidence.service.ts",
+          "counters": [
+            215,
+            237,
+            171,
+            231
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/claims/claim-status.errors.ts",
+          "counters": [
+            3,
+            3,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/claims/claim-status.gateway.ts",
+          "counters": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/claims/claim-status.models.ts",
+          "counters": [
+            3,
+            3,
+            2,
+            2
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/claims/claim-status.service.ts",
+          "counters": [
+            38,
+            42,
+            20,
+            29
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/claims/claim-status.testing.ts",
+          "counters": [
+            5,
+            5,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/claims/claim.gateway.ts",
+          "counters": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/claims/claim.models.ts",
+          "counters": [
+            15,
+            15,
+            38,
+            39
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/claims/claim.service.ts",
+          "counters": [
+            122,
+            135,
+            96,
+            112
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/dashboard/dashboard.gateway.ts",
+          "counters": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/dashboard/dashboard.models.ts",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "src/app/core/dashboard/dashboard.service.ts",
+          "counters": [
+            38,
+            38,
+            26,
+            27
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/dashboard/dashboard.testing.ts",
+          "counters": [
+            5,
+            5,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/i18n/transloco-loader.ts",
+          "counters": [
+            5,
+            5,
+            5,
+            5
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/market/document-number.ts",
+          "counters": [
+            8,
+            8,
+            9,
+            10
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/market/market.config.ts",
+          "counters": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/offers/offer-selection-storage.service.ts",
+          "counters": [
+            36,
+            40,
+            44,
+            48
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/offers/offer-selection.guard.ts",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "src/app/core/offers/offer-selection.service.ts",
+          "counters": [
+            160,
+            185,
+            125,
+            155
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/offers/offer.errors.ts",
+          "counters": [
+            10,
+            12,
+            10,
+            10
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/offers/offer.gateway.ts",
+          "counters": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/offers/offer.models.ts",
+          "counters": [
+            3,
+            3,
+            9,
+            9
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/partners/partner-context.service.ts",
+          "counters": [
+            51,
+            51,
+            56,
+            61
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/partners/partner.guard.ts",
+          "counters": [
+            10,
+            10,
+            4,
+            4
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/payments/simulated-payment.gateway.ts",
+          "counters": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/payments/simulated-payment.models.ts",
+          "counters": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/payments/simulated-payment.service.ts",
+          "counters": [
+            199,
+            209,
+            262,
+            275
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/payments/simulated-payment.testing.ts",
+          "counters": [
+            11,
+            11,
+            1,
+            1
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/policies/policy-modification.gateway.ts",
+          "counters": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/policies/policy-modification.models.ts",
+          "counters": [
+            6,
+            6,
+            2,
+            2
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/policies/policy-modification.testing.ts",
+          "counters": [
+            10,
+            10,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/policies/policy-renewal.gateway.ts",
+          "counters": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/policies/policy-renewal.models.ts",
+          "counters": [
+            7,
+            7,
+            2,
+            2
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/policies/policy-renewal.testing.ts",
+          "counters": [
+            11,
+            11,
+            3,
+            3
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/profiling/profiling-clock.service.ts",
+          "counters": [
+            9,
+            9,
+            13,
+            13
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/profiling/profiling.errors.ts",
+          "counters": [
+            13,
+            13,
+            15,
+            16
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/profiling/profiling.fixtures.ts",
+          "counters": [
+            6,
+            6,
+            1,
+            1
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/profiling/profiling.gateway.ts",
+          "counters": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/profiling/profiling.models.ts",
+          "counters": [
+            34,
+            34,
+            115,
+            115
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/quotes/quote-progress.ts",
+          "counters": [
+            7,
+            7,
+            32,
+            32
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/quotes/quote-request-storage.service.ts",
+          "counters": [
+            19,
+            23,
+            25,
+            30
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/quotes/quote-request.errors.ts",
+          "counters": [
+            7,
+            9,
+            0,
+            0
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "src/app/core/quotes/quote-request.gateway.ts",
+          "counters": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/quotes/quote-request.guard.ts",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "src/app/core/quotes/quote-request.models.ts",
+          "counters": [
+            2,
+            2,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/quotes/quote-request.service.ts",
+          "counters": [
+            38,
+            43,
+            10,
+            13
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/quotes/quote-resume.guard.ts",
+          "counters": [
+            55,
+            62,
+            43,
+            53
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/subscriptions/subscription-storage.service.ts",
+          "counters": [
+            20,
+            22,
+            36,
+            37
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/subscriptions/subscription.gateway.ts",
+          "counters": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/subscriptions/subscription.guard.ts",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "src/app/core/subscriptions/subscription.models.ts",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "src/app/core/subscriptions/subscription.service.ts",
+          "counters": [
+            38,
+            39,
+            10,
+            11
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/core/theme/theme.service.ts",
+          "counters": [
+            13,
+            13,
+            9,
+            11
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/data-access/advisor-exceptions/exception-application.ts",
+          "counters": [
+            14,
+            14,
+            47,
+            49
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/data-access/advisor-exceptions/http-advisor-exceptions.gateway.ts",
+          "counters": [
+            59,
+            70,
+            130,
+            152
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/data-access/advisor-exceptions/mock-advisor-exceptions.gateway.ts",
+          "counters": [
+            1,
+            5,
+            3,
+            5
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "src/app/data-access/advisor-exceptions/testing/exception-contract-real.json",
+          "counters": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/data-access/advisor-profiling/http-advisor-profiling.gateway.ts",
+          "counters": [
+            24,
+            26,
+            60,
+            62
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/data-access/advisor-profiling/mock-advisor-profiling.gateway.ts",
+          "counters": [
+            16,
+            16,
+            27,
+            29
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/data-access/auth/http-auth.gateway.ts",
+          "counters": [
+            74,
+            75,
+            109,
+            111
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/data-access/auth/mock-auth.gateway.ts",
+          "counters": [
+            20,
+            20,
+            12,
+            15
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/data-access/claims/http-claim-evidence.gateway.ts",
+          "counters": [
+            57,
+            57,
+            69,
+            74
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/data-access/claims/http-claim-status.gateway.ts",
+          "counters": [
+            25,
+            25,
+            39,
+            42
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/data-access/claims/http-claim.gateway.ts",
+          "counters": [
+            18,
+            19,
+            26,
+            28
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/data-access/dashboard/http-dashboard.gateway.ts",
+          "counters": [
+            55,
+            55,
+            72,
+            72
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/data-access/dashboard/testing/dashboard-empty-real.json",
+          "counters": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/data-access/dashboard/testing/dashboard-policies-integration.json",
+          "counters": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/data-access/dashboard/testing/dashboard-populated-real.json",
+          "counters": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/data-access/offers/http-offer.gateway.ts",
+          "counters": [
+            61,
+            71,
+            89,
+            100
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/data-access/offers/mock-offer.gateway.ts",
+          "counters": [
+            99,
+            113,
+            111,
+            134
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/data-access/partners/http-client-information.gateway.ts",
+          "counters": [
+            48,
+            50,
+            147,
+            157
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/data-access/payments/http-simulated-payment.gateway.ts",
+          "counters": [
+            25,
+            25,
+            67,
+            67
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/data-access/policies/http-policy-modification.gateway.ts",
+          "counters": [
+            98,
+            104,
+            117,
+            140
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/data-access/policies/http-policy-renewal.gateway.ts",
+          "counters": [
+            72,
+            77,
+            90,
+            106
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/data-access/profiling/http-profiling.gateway.ts",
+          "counters": [
+            21,
+            22,
+            16,
+            17
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/data-access/profiling/mock-profiling.gateway.ts",
+          "counters": [
+            45,
+            47,
+            52,
+            56
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/data-access/quotes/http-partner-quote.gateway.ts",
+          "counters": [
+            67,
+            71,
+            158,
+            169
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/data-access/quotes/http-quote-request.gateway.ts",
+          "counters": [
+            50,
+            54,
+            82,
+            86
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/data-access/quotes/mock-quote-request.gateway.ts",
+          "counters": [
+            19,
+            25,
+            11,
+            19
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "src/app/data-access/quotes/testing/insurance-product-detail.json",
+          "counters": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/data-access/subscriptions/http-subscription.gateway.ts",
+          "counters": [
+            26,
+            26,
+            27,
+            27
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/data-access/subscriptions/mock-subscription.gateway.ts",
+          "counters": [
+            9,
+            9,
+            8,
+            9
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/features/advisor/advisor-exceptions-page.component.html",
+          "counters": [
+            218,
+            233,
+            51,
+            62
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/features/advisor/advisor-exceptions-page.component.ts",
+          "counters": [
+            135,
+            151,
+            109,
+            134
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/features/advisor/mortgage-profiling-start-page.component.html",
+          "counters": [
+            151,
+            162,
+            40,
+            41
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/features/advisor/mortgage-profiling-start-page.component.ts",
+          "counters": [
+            94,
+            97,
+            77,
+            87
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/features/auth/access-unavailable-page.component.ts",
+          "counters": [
+            21,
+            25,
+            17,
+            18
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/features/auth/consent-page.component.ts",
+          "counters": [
+            4,
+            4,
+            10,
+            10
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/features/auth/login-page.component.html",
+          "counters": [
+            41,
+            47,
+            7,
+            14
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/features/auth/login-page.component.ts",
+          "counters": [
+            30,
+            31,
+            27,
+            30
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/features/auth/register-page.component.html",
+          "counters": [
+            96,
+            104,
+            15,
+            20
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/features/auth/register-page.component.ts",
+          "counters": [
+            46,
+            46,
+            40,
+            41
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/features/claims/claim-evidence-panel.component.html",
+          "counters": [
+            107,
+            109,
+            30,
+            35
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/features/claims/claim-evidence-panel.component.ts",
+          "counters": [
+            39,
+            41,
+            22,
+            31
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/features/claims/claim-report-page.component.html",
+          "counters": [
+            101,
+            104,
+            25,
+            25
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/features/claims/claim-report-page.component.ts",
+          "counters": [
+            43,
+            46,
+            40,
+            47
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/features/claims/claim-status-page.component.html",
+          "counters": [
+            73,
+            73,
+            11,
+            12
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/features/claims/claim-status-page.component.ts",
+          "counters": [
+            31,
+            33,
+            21,
+            24
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/features/dashboard/dashboard-page.component.html",
+          "counters": [
+            128,
+            128,
+            8,
+            10
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/features/dashboard/dashboard-page.component.ts",
+          "counters": [
+            11,
+            11,
+            18,
+            18
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/features/offers/offer-acceptance-page.component.html",
+          "counters": [
+            102,
+            113,
+            31,
+            35
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/features/offers/offer-acceptance-page.component.ts",
+          "counters": [
+            63,
+            64,
+            52,
+            57
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/features/offers/offer-selection-page.component.html",
+          "counters": [
+            94,
+            127,
+            22,
+            29
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "src/app/features/offers/offer-selection-page.component.ts",
+          "counters": [
+            12,
+            16,
+            10,
+            16
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "src/app/features/partners/client-information-page.component.ts",
+          "counters": [
+            226,
+            255,
+            115,
+            136
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/features/partners/partner-home-page.component.html",
+          "counters": [
+            43,
+            43,
+            16,
+            18
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/features/partners/partner-home-page.component.ts",
+          "counters": [
+            9,
+            9,
+            11,
+            12
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/features/partners/partner-quote-panel.component.html",
+          "counters": [
+            106,
+            109,
+            27,
+            32
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/features/partners/partner-quote-panel.component.ts",
+          "counters": [
+            126,
+            145,
+            91,
+            106
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/features/partners/testing/partner-context-real.json",
+          "counters": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/features/policies/policy-modification-page.component.html",
+          "counters": [
+            124,
+            138,
+            32,
+            40
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/features/policies/policy-modification-page.component.ts",
+          "counters": [
+            98,
+            107,
+            50,
+            64
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/features/policies/policy-renewal-page.component.html",
+          "counters": [
+            100,
+            115,
+            28,
+            36
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/features/policies/policy-renewal-page.component.ts",
+          "counters": [
+            84,
+            101,
+            49,
+            71
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/features/quotes/quote-request-page.component.html",
+          "counters": [
+            342,
+            383,
+            87,
+            110
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/features/quotes/quote-request-page.component.ts",
+          "counters": [
+            193,
+            196,
+            131,
+            146
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/features/quotes/quote-summary-page.component.html",
+          "counters": [
+            56,
+            58,
+            8,
+            10
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/features/quotes/quote-summary-page.component.ts",
+          "counters": [
+            35,
+            36,
+            25,
+            32
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/features/subscriptions/subscription-status-page.component.html",
+          "counters": [
+            161,
+            162,
+            51,
+            53
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/features/subscriptions/subscription-status-page.component.ts",
+          "counters": [
+            36,
+            36,
+            38,
+            40
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/layout/advisor-layout/advisor-layout.component.html",
+          "counters": [
+            52,
+            60,
+            3,
+            6
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/layout/advisor-layout/advisor-layout.component.ts",
+          "counters": [
+            14,
+            25,
+            12,
+            18
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "src/app/layout/authenticated-layout/authenticated-layout.component.html",
+          "counters": [
+            73,
+            87,
+            11,
+            16
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/layout/authenticated-layout/authenticated-layout.component.ts",
+          "counters": [
+            17,
+            28,
+            13,
+            18
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "src/app/shared/brand/brand.component.ts",
+          "counters": [
+            11,
+            11,
+            12,
+            12
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/shared/dates/localized-date-adapter.ts",
+          "counters": [
+            13,
+            15,
+            30,
+            32
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/shared/input-filter/input-filter.directive.ts",
+          "counters": [
+            27,
+            29,
+            30,
+            34
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/shared/profiling/profiling-panel.component.html",
+          "counters": [
+            181,
+            182,
+            49,
+            52
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/shared/profiling/profiling-panel.component.ts",
+          "counters": [
+            109,
+            114,
+            93,
+            99
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/app/shared/svg-icon/svg-icon.component.ts",
+          "counters": [
+            16,
+            21,
+            20,
+            22
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "src/app/shared/theme-toggle/theme-toggle.component.ts",
+          "counters": [
+            6,
+            6,
+            11,
+            12
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/environments/environment.backend.ts",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "src/environments/environment.development.ts",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "src/environments/environment.local.ts",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "src/environments/environment.model.ts",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "src/environments/environment.ts",
+          "counters": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "src/main.ts",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        }
+      ],
+      "unmeasured_files": 25
     },
     {
+      "key": "android",
       "name": "Android",
       "repository": "JUANES545/solventa-app-pf2",
-      "source_sha": "6ca9d4f79d2aea65a759616b92109c101f64ca8d",
-      "reference_sha": "9731d03a8e594702120b3d54fbd49beb117ce4ab",
-      "covered": 4292,
-      "total": 5043,
-      "percentage": 85.11,
-      "branches": {"covered": 2674, "total": 3639, "percentage": 73.48},
-      "tests": {"passed": 360, "failed": 0, "skipped": 1, "total": 361},
-      "check_id": 128820473006,
-      "check_url": "https://github.com/JUANES545/solventa-app-pf2/runs/128820473006",
-      "measured_at": "2026-11-08T18:33:15Z"
+      "source_sha": "ab743849a00e91e538757823215649005677a004",
+      "tree_sha": "ac27e59a040940a6694e571347dc54cfee557d73",
+      "measurement_kind": "local",
+      "scope": "JaCoCo JVM, clases debug transformadas por Hilt. Sin emulador, pruebas UI ni instalación.",
+      "command": "gradlew.bat --offline --no-daemon --max-workers=2 :app:jacocoDebugUnitTestReport",
+      "counters": [
+        6105,
+        6766,
+        3843,
+        4989
+      ],
+      "tests": {
+        "total": 534,
+        "failed": 0,
+        "skipped": 1,
+        "passed": 533
+      },
+      "modules": [
+        {
+          "name": "App JVM",
+          "counters": [
+            6105,
+            6766,
+            3843,
+            4989
+          ],
+          "files": 96,
+          "source": "app/build/reports/coverage/unit/coverage.xml",
+          "sha256": "52a370daab010f7ccfd8cd061ab077ee878e5a338defd026928b0cb75d6ebdd5"
+        }
+      ],
+      "files": [
+        {
+          "path": ".github/scripts/backport.cjs",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": ".github/scripts/deploy_appetize.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": ".github/scripts/prepare_release.cjs",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": ".github/scripts/release_android.cjs",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": ".github/scripts/verified-backport.cjs",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "Jenkinsfile",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "[Generado o inline] co/solventa/mobile/Effects.kt",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "[Generado o inline] co/solventa/mobile/SolventaApplication_ComponentTreeDeps.java",
+          "counters": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "[Generado o inline] co/solventa/mobile/core/location/Effects.kt",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "[Generado o inline] co/solventa/mobile/core/location/_Sequences.kt",
+          "counters": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "[Generado o inline] co/solventa/mobile/core/ui/Effects.kt",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "[Generado o inline] co/solventa/mobile/core/ui/_Sequences.kt",
+          "counters": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "[Generado o inline] co/solventa/mobile/feature/assistance/Effects.kt",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "[Generado o inline] co/solventa/mobile/feature/assistance/HiltWrapper_AssistanceModule.java",
+          "counters": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "[Generado o inline] co/solventa/mobile/feature/auth/AuthModule_RepositoryFactory.java",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "[Generado o inline] co/solventa/mobile/feature/auth/Effects.kt",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "[Generado o inline] co/solventa/mobile/feature/claim/Effects.kt",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "[Generado o inline] co/solventa/mobile/feature/evidence/Effects.kt",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "[Generado o inline] co/solventa/mobile/feature/notification/Comparisons.kt",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "[Generado o inline] co/solventa/mobile/feature/notification/Effects.kt",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "[Generado o inline] co/solventa/mobile/feature/notification/HiltWrapper_NotificationModule.java",
+          "counters": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "[Generado o inline] co/solventa/mobile/feature/photo/Effects.kt",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "[Generado o inline] co/solventa/mobile/feature/photo/View.kt",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "app/build.gradle.kts",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "app/src/androidTestMock/java/co/solventa/mobile/mock/DemoMediaDeviceTest.kt",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "app/src/androidTestMock/java/co/solventa/mobile/mock/DemoPhotoPreparationDeviceTest.kt",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "app/src/androidTestMock/java/co/solventa/mobile/mock/DemoReadinessDeviceTest.kt",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "app/src/androidTestMock/java/co/solventa/mobile/mock/DemoVarietyDeviceTest.kt",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "app/src/androidTestMock/java/co/solventa/mobile/mock/LegacyBlueEvidenceCleanupDeviceTest.kt",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "app/src/androidTestMock/java/co/solventa/mobile/mock/LocationPermissionPromptDeviceTest.kt",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "app/src/androidTestMock/java/co/solventa/mobile/mock/MockFlowsDeviceTest.kt",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "app/src/androidTestMock/java/co/solventa/mobile/mock/TestReportCleanupDeviceTest.kt",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/MainActivity.kt",
+          "counters": [
+            51,
+            66,
+            15,
+            24
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/SolventaApp.kt",
+          "counters": [
+            111,
+            144,
+            210,
+            281
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/SolventaApplication.kt",
+          "counters": [
+            2,
+            2,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/core/SyncResult.kt",
+          "counters": [
+            17,
+            17,
+            31,
+            38
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/core/designsystem/SolventaMotion.kt",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/core/designsystem/SolventaTheme.kt",
+          "counters": [
+            76,
+            76,
+            2,
+            2
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/core/location/DeviceLocation.kt",
+          "counters": [
+            59,
+            66,
+            33,
+            58
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/core/location/LocationPermission.kt",
+          "counters": [
+            51,
+            55,
+            30,
+            44
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/core/ui/AccessBackground.kt",
+          "counters": [
+            58,
+            79,
+            43,
+            56
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/core/ui/BrandMark.kt",
+          "counters": [
+            28,
+            28,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/core/ui/CameraPermission.kt",
+          "counters": [
+            54,
+            58,
+            30,
+            42
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/core/ui/RetryOnReconnect.kt",
+          "counters": [
+            45,
+            45,
+            28,
+            28
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/core/ui/SolventaDateTimeFields.kt",
+          "counters": [
+            53,
+            53,
+            34,
+            46
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/core/ui/SolventaPage.kt",
+          "counters": [
+            76,
+            76,
+            51,
+            52
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/core/ui/SolventaPresentation.kt",
+          "counters": [
+            105,
+            141,
+            49,
+            60
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/core/ui/SolventaRefreshing.kt",
+          "counters": [
+            11,
+            11,
+            6,
+            6
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/core/ui/SolventaSection.kt",
+          "counters": [
+            34,
+            34,
+            18,
+            20
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/assistance/Assistance.kt",
+          "counters": [
+            46,
+            46,
+            31,
+            54
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/assistance/AssistanceHost.kt",
+          "counters": [
+            0,
+            11,
+            0,
+            12
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/assistance/AssistanceLocation.kt",
+          "counters": [
+            18,
+            29,
+            2,
+            6
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/assistance/AssistanceScreen.kt",
+          "counters": [
+            201,
+            216,
+            98,
+            134
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/assistance/AssistanceViewModel.kt",
+          "counters": [
+            141,
+            156,
+            37,
+            60
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/assistance/MobileAssistanceApi.kt",
+          "counters": [
+            83,
+            96,
+            16,
+            34
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/auth/AccountScreen.kt",
+          "counters": [
+            40,
+            49,
+            23,
+            40
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/auth/AndroidBiometricKeys.kt",
+          "counters": [
+            69,
+            69,
+            25,
+            26
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/auth/AndroidBiometricSigner.kt",
+          "counters": [
+            112,
+            116,
+            51,
+            56
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/auth/AuthModule.kt",
+          "counters": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/auth/AuthRepository.kt",
+          "counters": [
+            175,
+            176,
+            74,
+            86
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/auth/AuthViewModel.kt",
+          "counters": [
+            154,
+            160,
+            78,
+            91
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/auth/BiometricAccessInfo.kt",
+          "counters": [
+            35,
+            35,
+            16,
+            17
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/auth/BiometricAccountSection.kt",
+          "counters": [
+            67,
+            67,
+            40,
+            40
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/auth/BiometricProtocol.kt",
+          "counters": [
+            45,
+            45,
+            65,
+            70
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/auth/BiometricRepository.kt",
+          "counters": [
+            63,
+            63,
+            25,
+            28
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/auth/BiometricViewModel.kt",
+          "counters": [
+            116,
+            117,
+            54,
+            66
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/auth/EncryptedAuthStore.kt",
+          "counters": [
+            38,
+            38,
+            14,
+            14
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/auth/LoginScreen.kt",
+          "counters": [
+            146,
+            148,
+            92,
+            95
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/auth/MobileAuthApi.kt",
+          "counters": [
+            92,
+            92,
+            94,
+            98
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/auth/RegistrationScreen.kt",
+          "counters": [
+            174,
+            174,
+            83,
+            88
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/claim/Claim.kt",
+          "counters": [
+            54,
+            54,
+            34,
+            36
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/claim/ClaimCard.kt",
+          "counters": [
+            17,
+            17,
+            7,
+            10
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/claim/ClaimLocationAddress.kt",
+          "counters": [
+            19,
+            27,
+            23,
+            26
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/claim/ClaimLocationField.kt",
+          "counters": [
+            112,
+            113,
+            63,
+            88
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/claim/ClaimScreen.kt",
+          "counters": [
+            195,
+            201,
+            169,
+            194
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/claim/ClaimStatusScreen.kt",
+          "counters": [
+            77,
+            78,
+            56,
+            60
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/claim/ClaimStatusViewModel.kt",
+          "counters": [
+            65,
+            65,
+            42,
+            44
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/claim/ClaimStore.kt",
+          "counters": [
+            86,
+            86,
+            69,
+            78
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/claim/ClaimViewModel.kt",
+          "counters": [
+            134,
+            134,
+            99,
+            105
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/claim/MobileClaimApi.kt",
+          "counters": [
+            39,
+            39,
+            53,
+            60
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/claim/OperationalReference.kt",
+          "counters": [
+            6,
+            6,
+            6,
+            6
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/evidence/Evidence.kt",
+          "counters": [
+            69,
+            70,
+            93,
+            126
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/evidence/EvidenceCamera.kt",
+          "counters": [
+            89,
+            136,
+            48,
+            92
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/evidence/EvidenceGallery.kt",
+          "counters": [
+            105,
+            131,
+            58,
+            79
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/evidence/EvidenceHost.kt",
+          "counters": [
+            27,
+            27,
+            23,
+            32
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/evidence/EvidenceLocation.kt",
+          "counters": [
+            1,
+            4,
+            0,
+            2
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/evidence/EvidenceMedia.kt",
+          "counters": [
+            83,
+            149,
+            66,
+            158
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/evidence/EvidenceScreen.kt",
+          "counters": [
+            235,
+            254,
+            211,
+            268
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/evidence/EvidenceStore.kt",
+          "counters": [
+            161,
+            162,
+            123,
+            172
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/evidence/EvidenceThumbnail.kt",
+          "counters": [
+            41,
+            57,
+            23,
+            30
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/evidence/EvidenceUploader.kt",
+          "counters": [
+            27,
+            27,
+            14,
+            18
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/evidence/EvidenceViewModel.kt",
+          "counters": [
+            226,
+            298,
+            111,
+            224
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/evidence/MobileEvidenceApi.kt",
+          "counters": [
+            204,
+            216,
+            168,
+            217
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/home/HomeScreen.kt",
+          "counters": [
+            93,
+            100,
+            40,
+            52
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/notification/AndroidNotificationPresenter.kt",
+          "counters": [
+            11,
+            45,
+            16,
+            18
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/notification/MobileNotificationApi.kt",
+          "counters": [
+            132,
+            138,
+            48,
+            77
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/notification/Notification.kt",
+          "counters": [
+            42,
+            43,
+            4,
+            6
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/notification/NotificationModule.kt",
+          "counters": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/notification/NotificationScreen.kt",
+          "counters": [
+            154,
+            219,
+            86,
+            152
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/notification/NotificationStore.kt",
+          "counters": [
+            48,
+            50,
+            17,
+            22
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/notification/NotificationViewModel.kt",
+          "counters": [
+            210,
+            236,
+            92,
+            122
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/photo/DocumentFrameAnalyzer.kt",
+          "counters": [
+            30,
+            33,
+            12,
+            14
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/photo/DocumentFrameOverlay.kt",
+          "counters": [
+            27,
+            27,
+            32,
+            38
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/photo/LocalPhotoCamera.kt",
+          "counters": [
+            158,
+            172,
+            107,
+            117
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/photo/PhotoFiles.kt",
+          "counters": [
+            37,
+            38,
+            44,
+            50
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/photo/PhotoReviewHost.kt",
+          "counters": [
+            60,
+            61,
+            36,
+            38
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/photo/PhotoReviewScreen.kt",
+          "counters": [
+            93,
+            96,
+            50,
+            54
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/photo/PhotoReviewViewModel.kt",
+          "counters": [
+            126,
+            128,
+            66,
+            80
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/photo/SelfieAnalyzer.kt",
+          "counters": [
+            94,
+            99,
+            37,
+            44
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/photo/SelfieGeometry.kt",
+          "counters": [
+            15,
+            15,
+            17,
+            18
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/main/java/co/solventa/mobile/feature/photo/SelfieGuidance.kt",
+          "counters": [
+            54,
+            54,
+            82,
+            90
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "app/src/mock/java/co/solventa/mobile/mock/LegacyBlueEvidenceCleanup.kt",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "app/src/mock/java/co/solventa/mobile/mock/MockBackend.kt",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "app/src/mock/java/co/solventa/mobile/mock/MockControlActivity.kt",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "app/src/mock/java/co/solventa/mobile/mock/MockInitializer.kt",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "app/src/mock/java/co/solventa/mobile/mock/MockNotificationFailure.kt",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "app/src/mock/java/co/solventa/mobile/mock/MockNotificationReceiver.kt",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "app/src/testMock/java/co/solventa/mobile/core/location/DemoLocationTest.kt",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "app/src/testMock/java/co/solventa/mobile/feature/evidence/EvidenceDemoDeletionTest.kt",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "app/src/testMock/java/co/solventa/mobile/mock/LegacyBlueEvidenceCleanupTest.kt",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "app/src/testMock/java/co/solventa/mobile/mock/MockBackendTest.kt",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "app/src/testMock/java/co/solventa/mobile/mock/MockNotificationReceiverTest.kt",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "build.gradle.kts",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "infra/jenkins/agent-lifecycle.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "infra/jenkins/bootstrap-agent.sh",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "infra/jenkins/bootstrap-controller.sh",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "infra/jenkins/comment-policy.groovy",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "infra/jenkins/configure-agent.groovy",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "infra/jenkins/configure-comment-trigger.groovy",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "infra/jenkins/configure-multibranch.groovy",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "infra/jenkins/configure-reporting.groovy",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "infra/jenkins/configure-security.groovy",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "infra/jenkins/create-pilot-job.groovy",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "infra/jenkins/introduce-service-credential.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "scripts/New-DemoNotificationShortcut.ps1",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "scripts/Send-DemoNotification.ps1",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "scripts/ci_summary.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "scripts/claim_status_stack.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "scripts/coverage_summary.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "scripts/verify_file_coverage.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "settings.gradle.kts",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        }
+      ],
+      "unmeasured_files": 45
     },
     {
+      "key": "backend",
       "name": "Backend",
       "repository": "Migue765/backend-solventa",
-      "source_sha": "ef6394f945df5ceb97392367d23bc9536f23e9f7",
-      "reference_sha": "7e579b2e454f64cbff1ed562674b47e24ad6f84a",
-      "covered": 11267,
-      "total": 12882,
-      "percentage": 87.46,
-      "branches": {"covered": 1733, "total": 2570, "percentage": 67.43},
-      "tests": {"passed": 1934, "failed": 0, "skipped": 17, "total": 1951},
-      "check_id": 128843465030,
-      "check_url": "https://github.com/Migue765/backend-solventa/runs/128843465030",
-      "measured_at": "2026-11-08T20:09:16Z",
-      "aggregation": "sum(covered) / sum(total) for modules reported by Jenkins",
+      "source_sha": "2406ee8711bb6331076379e13800c9ed232d8d32",
+      "tree_sha": "a69176cd1322276f2219dffcd9040b29fd19ee0e",
+      "measurement_kind": "local",
+      "scope": "Scripts Python y nueve servicios. Suma de contadores disjuntos; sin promedio de porcentajes.",
+      "command": "python -m pytest <tests del módulo> --cov=<scripts o services/<módulo>/src> --cov-branch --cov-report=xml",
+      "counters": [
+        11814,
+        13377,
+        1833,
+        2680
+      ],
+      "tests": {
+        "total": 2053,
+        "failed": 0,
+        "skipped": 3,
+        "passed": 2050
+      },
       "modules": [
-        {"name": "Scripts", "lines": {"covered": 266, "total": 338, "percentage": 78.70}, "branches": {"covered": 96, "total": 130, "percentage": 73.85}},
-        {"name": "asistencias", "lines": {"covered": 303, "total": 332, "percentage": 91.27}, "branches": {"covered": 40, "total": 58, "percentage": 68.97}},
-        {"name": "bff-movil", "lines": {"covered": 696, "total": 835, "percentage": 83.35}, "branches": {"covered": 91, "total": 164, "percentage": 55.49}},
-        {"name": "bff-web", "lines": {"covered": 2532, "total": 3029, "percentage": 83.59}, "branches": {"covered": 338, "total": 528, "percentage": 64.02}},
-        {"name": "cotizacion", "lines": {"covered": 3191, "total": 3472, "percentage": 91.91}, "branches": {"covered": 512, "total": 700, "percentage": 73.14}},
-        {"name": "identidad", "lines": {"covered": 1619, "total": 1688, "percentage": 95.91}, "branches": {"covered": 245, "total": 292, "percentage": 83.90}},
-        {"name": "notificaciones", "lines": {"covered": 361, "total": 398, "percentage": 90.70}, "branches": {"covered": 45, "total": 68, "percentage": 66.18}},
-        {"name": "perfilamiento", "lines": {"covered": 1312, "total": 1457, "percentage": 90.05}, "branches": {"covered": 222, "total": 302, "percentage": 73.51}},
-        {"name": "polizas", "lines": {"covered": 179, "total": 185, "percentage": 96.76}, "branches": {"covered": 27, "total": 32, "percentage": 84.38}},
-        {"name": "siniestros", "lines": {"covered": 808, "total": 1148, "percentage": 70.38}, "branches": {"covered": 117, "total": 296, "percentage": 39.53}}
-      ]
+        {
+          "name": "Scripts",
+          "counters": [
+            266,
+            338,
+            96,
+            130
+          ],
+          "files": 6,
+          "source": "reports/coverage/root.xml",
+          "sha256": "9077fe2ac4aa8f74ac6f81e5540f195772451be66bdc7986867f221935ec0831"
+        },
+        {
+          "name": "asistencias",
+          "counters": [
+            303,
+            332,
+            40,
+            58
+          ],
+          "files": 6,
+          "source": "reports/coverage/asistencias.xml",
+          "sha256": "cae3239c5a3e958cb4675ec96ce5f1f4c348c28aa198c6b374dea2ab608dd73a"
+        },
+        {
+          "name": "bff-movil",
+          "counters": [
+            696,
+            835,
+            91,
+            164
+          ],
+          "files": 24,
+          "source": "reports/coverage/bff-movil.xml",
+          "sha256": "5ee04ed6524006232282d141d950b1c933b5e1aae8ed73beb1da382fe34a98de"
+        },
+        {
+          "name": "bff-web",
+          "counters": [
+            2532,
+            3031,
+            338,
+            528
+          ],
+          "files": 52,
+          "source": "reports/coverage/bff-web.xml",
+          "sha256": "ef50326bc76bb12d2a81fa7ef770019c5adee0b52cd45cd11b2a0e3a738f157a"
+        },
+        {
+          "name": "cotizacion",
+          "counters": [
+            3209,
+            3484,
+            518,
+            702
+          ],
+          "files": 64,
+          "source": "reports/coverage/cotizacion.xml",
+          "sha256": "52fa72fbc4829153854f4582a4dddd31215dd4bcd04e26a4f8969612212ee2b3"
+        },
+        {
+          "name": "identidad",
+          "counters": [
+            1619,
+            1688,
+            245,
+            292
+          ],
+          "files": 42,
+          "source": "reports/coverage/identidad.xml",
+          "sha256": "c5f9652aedc936d4bec999a0461435789d12723697c0b67dbfee6fa1d2a9e52c"
+        },
+        {
+          "name": "notificaciones",
+          "counters": [
+            361,
+            398,
+            45,
+            68
+          ],
+          "files": 6,
+          "source": "reports/coverage/notificaciones.xml",
+          "sha256": "aef88683e85f2f0f2f0af4c763057cbcc390071ee2e96416daf2a6b8535e16bc"
+        },
+        {
+          "name": "perfilamiento",
+          "counters": [
+            1312,
+            1457,
+            222,
+            302
+          ],
+          "files": 11,
+          "source": "reports/coverage/perfilamiento.xml",
+          "sha256": "4624cd0e5165d7a0999a921eb832bcb943a6239ff6aefe38058ace1588fae423"
+        },
+        {
+          "name": "polizas",
+          "counters": [
+            179,
+            185,
+            27,
+            32
+          ],
+          "files": 5,
+          "source": "reports/coverage/polizas.xml",
+          "sha256": "7c9454f316cbfb0c70e64a09fa155818fa945d9f5c140bbd7f975191c697338d"
+        },
+        {
+          "name": "siniestros",
+          "counters": [
+            1337,
+            1629,
+            211,
+            404
+          ],
+          "files": 17,
+          "source": "reports/coverage/siniestros.xml",
+          "sha256": "65186ec60c4bc5c42cc9bf0fc4ca5279f86ae9eb8adbb34135a2073509c73218"
+        }
+      ],
+      "files": [
+        {
+          "path": ".github/scripts/verified-backport.cjs",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "Jenkinsfile",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "deploy/codebuild/deploy.sh",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "infra/jenkins/backend-reconnect.groovy",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "infra/jenkins/backend-shared-lifecycle.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "infra/jenkins/configure-reporting.groovy",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "infra/jenkins/prepare-controller.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "scripts/__init__.py",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "scripts/ci_summary.py",
+          "counters": [
+            32,
+            38,
+            12,
+            14
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "scripts/configure_encrypted_login.py",
+          "counters": [
+            57,
+            82,
+            21,
+            32
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "scripts/coverage_summary.py",
+          "counters": [
+            74,
+            92,
+            30,
+            36
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "scripts/jenkins-tests.sh",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "scripts/migrate_perfilamiento.py",
+          "counters": [
+            86,
+            101,
+            31,
+            40
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "scripts/validate_openapi.py",
+          "counters": [
+            17,
+            25,
+            2,
+            8
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "services/asistencias/migrations/env.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/asistencias/migrations/versions/0001_asistencias.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/asistencias/src/asistencias/__init__.py",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "services/asistencias/src/asistencias/app.py",
+          "counters": [
+            73,
+            81,
+            7,
+            10
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/asistencias/src/asistencias/authorization.py",
+          "counters": [
+            45,
+            53,
+            8,
+            10
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/asistencias/src/asistencias/domain.py",
+          "counters": [
+            59,
+            65,
+            9,
+            14
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/asistencias/src/asistencias/models.py",
+          "counters": [
+            41,
+            41,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/asistencias/src/asistencias/repository.py",
+          "counters": [
+            85,
+            92,
+            16,
+            24
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-movil/src/bff_movil/__init__.py",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "services/bff-movil/src/bff_movil/api/__init__.py",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "services/bff-movil/src/bff_movil/api/assistance.py",
+          "counters": [
+            53,
+            60,
+            10,
+            16
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-movil/src/bff_movil/api/biometrics.py",
+          "counters": [
+            101,
+            119,
+            8,
+            16
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-movil/src/bff_movil/api/claims.py",
+          "counters": [
+            20,
+            101,
+            0,
+            40
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "services/bff-movil/src/bff_movil/api/health.py",
+          "counters": [
+            5,
+            5,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-movil/src/bff_movil/api/identity.py",
+          "counters": [
+            22,
+            23,
+            3,
+            4
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-movil/src/bff_movil/api/notifications.py",
+          "counters": [
+            45,
+            60,
+            10,
+            20
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "services/bff-movil/src/bff_movil/api/schemas.py",
+          "counters": [
+            28,
+            28,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-movil/src/bff_movil/api/security.py",
+          "counters": [
+            22,
+            22,
+            4,
+            4
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-movil/src/bff_movil/api/sessions.py",
+          "counters": [
+            61,
+            62,
+            2,
+            2
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-movil/src/bff_movil/api/users.py",
+          "counters": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-movil/src/bff_movil/app.py",
+          "counters": [
+            52,
+            54,
+            4,
+            4
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-movil/src/bff_movil/application/__init__.py",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "services/bff-movil/src/bff_movil/application/biometric_ports.py",
+          "counters": [
+            3,
+            3,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-movil/src/bff_movil/application/ports.py",
+          "counters": [
+            7,
+            7,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-movil/src/bff_movil/config.py",
+          "counters": [
+            37,
+            40,
+            9,
+            12
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-movil/src/bff_movil/domain/__init__.py",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "services/bff-movil/src/bff_movil/domain/auth.py",
+          "counters": [
+            23,
+            23,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-movil/src/bff_movil/domain/errors.py",
+          "counters": [
+            8,
+            8,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-movil/src/bff_movil/infrastructure/__init__.py",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "services/bff-movil/src/bff_movil/infrastructure/http_identity_gateway.py",
+          "counters": [
+            95,
+            103,
+            22,
+            26
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-movil/src/bff_movil/infrastructure/jwt_verifier.py",
+          "counters": [
+            87,
+            90,
+            19,
+            20
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-movil/src/bff_movil/problems.py",
+          "counters": [
+            7,
+            7,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/__init__.py",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/api/__init__.py",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/api/claim_status.py",
+          "counters": [
+            37,
+            37,
+            4,
+            4
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/api/claims.py",
+          "counters": [
+            28,
+            128,
+            2,
+            60
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/api/client_information.py",
+          "counters": [
+            117,
+            127,
+            31,
+            36
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/api/consents.py",
+          "counters": [
+            47,
+            48,
+            3,
+            4
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/api/health.py",
+          "counters": [
+            5,
+            5,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/api/identity.py",
+          "counters": [
+            21,
+            21,
+            2,
+            2
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/api/mortgage_profiling.py",
+          "counters": [
+            97,
+            102,
+            13,
+            16
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/api/open_finance_exceptions.py",
+          "counters": [
+            137,
+            161,
+            34,
+            48
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/api/partner_quotes.py",
+          "counters": [
+            194,
+            234,
+            35,
+            52
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/api/quotes.py",
+          "counters": [
+            258,
+            350,
+            31,
+            48
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/api/schemas.py",
+          "counters": [
+            35,
+            35,
+            2,
+            2
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/api/security.py",
+          "counters": [
+            47,
+            48,
+            13,
+            14
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/api/sessions.py",
+          "counters": [
+            88,
+            90,
+            6,
+            6
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/api/users.py",
+          "counters": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/app.py",
+          "counters": [
+            81,
+            81,
+            6,
+            6
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/application/__init__.py",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/application/claim_ports.py",
+          "counters": [
+            4,
+            4,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/application/client_information_ports.py",
+          "counters": [
+            4,
+            4,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/application/mortgage_ports.py",
+          "counters": [
+            3,
+            3,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/application/open_finance_exception_ports.py",
+          "counters": [
+            3,
+            3,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/application/ports.py",
+          "counters": [
+            8,
+            8,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/application/profiling_ports.py",
+          "counters": [
+            3,
+            3,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/application/quote_ports.py",
+          "counters": [
+            5,
+            5,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/config.py",
+          "counters": [
+            39,
+            42,
+            9,
+            12
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/domain/__init__.py",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/domain/auth.py",
+          "counters": [
+            28,
+            28,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/domain/claims.py",
+          "counters": [
+            67,
+            70,
+            4,
+            6
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/domain/client_information.py",
+          "counters": [
+            40,
+            40,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/domain/dashboard.py",
+          "counters": [
+            93,
+            102,
+            4,
+            10
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/domain/document_types.py",
+          "counters": [
+            6,
+            7,
+            1,
+            2
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/domain/errors.py",
+          "counters": [
+            8,
+            8,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/domain/mortgage_profiling.py",
+          "counters": [
+            43,
+            43,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/domain/open_finance_exceptions.py",
+          "counters": [
+            29,
+            29,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/domain/partner_offer.py",
+          "counters": [
+            76,
+            76,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/domain/partner_operation.py",
+          "counters": [
+            65,
+            65,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/domain/product_data.py",
+          "counters": [
+            40,
+            42,
+            16,
+            18
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/domain/profiling.py",
+          "counters": [
+            6,
+            6,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/domain/quote_errors.py",
+          "counters": [
+            17,
+            17,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/domain/quotes.py",
+          "counters": [
+            152,
+            152,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/infrastructure/__init__.py",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/infrastructure/http_claim_gateway.py",
+          "counters": [
+            31,
+            33,
+            6,
+            6
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/infrastructure/http_client_information_gateway.py",
+          "counters": [
+            19,
+            51,
+            0,
+            8
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/infrastructure/http_identity_gateway.py",
+          "counters": [
+            129,
+            164,
+            27,
+            46
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/infrastructure/http_mortgage_profiling_gateway.py",
+          "counters": [
+            16,
+            49,
+            0,
+            8
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/infrastructure/http_open_finance_exception_gateway.py",
+          "counters": [
+            15,
+            50,
+            0,
+            10
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/infrastructure/http_partner_quote_gateway.py",
+          "counters": [
+            46,
+            52,
+            6,
+            8
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/infrastructure/http_profiling_gateway.py",
+          "counters": [
+            44,
+            46,
+            12,
+            12
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/infrastructure/http_quote_gateway.py",
+          "counters": [
+            178,
+            235,
+            47,
+            58
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/infrastructure/jwt_verifier.py",
+          "counters": [
+            92,
+            95,
+            21,
+            22
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/bff-web/src/bff_web/problems.py",
+          "counters": [
+            11,
+            12,
+            3,
+            4
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/migrations/env.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/cotizacion/migrations/versions/0001_crear_tablas_cotizacion.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/cotizacion/migrations/versions/0002_agregar_solicitudes.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/cotizacion/migrations/versions/0003_reglas_decisiones_outbox.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/cotizacion/migrations/versions/0004_agregar_selecciones.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/cotizacion/migrations/versions/0005_agregar_datos_producto.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/cotizacion/migrations/versions/0006_agregar_suscripciones.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/cotizacion/migrations/versions/0006_agregar_tarifa_climatica.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/cotizacion/migrations/versions/0006_modelo_academico_v1.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/cotizacion/migrations/versions/0007_unir_clima_academico.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/cotizacion/migrations/versions/0008_unir_clima_suscripciones.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/cotizacion/migrations/versions/0009_agregar_pagos_simulados.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/cotizacion/migrations/versions/0010_emision_polizas.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/cotizacion/migrations/versions/0011_operaciones_hipotecarias.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/cotizacion/migrations/versions/0012_admision_socios.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/cotizacion/migrations/versions/0013_ofertas_hipotecarias.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/cotizacion/migrations/versions/0013_ofertas_socios.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/cotizacion/migrations/versions/0014_unir_ofertas_socios_hipotecarias.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/cotizacion/migrations/versions/0015_intentos_pago_simulado.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/cotizacion/migrations/versions/0016_conciliacion_emision.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/cotizacion/migrations/versions/0017_selecciones_provisionales.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/cotizacion/migrations/versions/0018_pagos_simulados_pendientes.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/__init__.py",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/api/__init__.py",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/api/cotizaciones.py",
+          "counters": [
+            18,
+            18,
+            2,
+            2
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/api/health.py",
+          "counters": [
+            8,
+            8,
+            2,
+            2
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/api/operaciones_hipotecarias.py",
+          "counters": [
+            29,
+            34,
+            3,
+            6
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/api/operaciones_socios.py",
+          "counters": [
+            91,
+            107,
+            17,
+            28
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/api/schemas.py",
+          "counters": [
+            129,
+            132,
+            9,
+            12
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/api/solicitudes.py",
+          "counters": [
+            156,
+            202,
+            14,
+            38
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/app.py",
+          "counters": [
+            145,
+            149,
+            3,
+            4
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/application/__init__.py",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/application/calculadora_cotizacion.py",
+          "counters": [
+            53,
+            58,
+            11,
+            14
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/application/crear_cotizacion.py",
+          "counters": [
+            33,
+            33,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/application/emision.py",
+          "counters": [
+            6,
+            9,
+            1,
+            2
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/application/iniciar_operacion_hipotecaria.py",
+          "counters": [
+            60,
+            65,
+            7,
+            12
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/application/iniciar_solicitud_socio.py",
+          "counters": [
+            59,
+            62,
+            7,
+            10
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/application/oferta_hipotecaria.py",
+          "counters": [
+            52,
+            59,
+            9,
+            16
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/application/ofertas.py",
+          "counters": [
+            166,
+            184,
+            53,
+            66
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/application/ofertas_socio.py",
+          "counters": [
+            64,
+            73,
+            17,
+            24
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/application/pagos.py",
+          "counters": [
+            37,
+            38,
+            7,
+            8
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/application/perfilamiento.py",
+          "counters": [
+            11,
+            14,
+            3,
+            6
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/application/ports.py",
+          "counters": [
+            36,
+            36,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/application/registrar_solicitud.py",
+          "counters": [
+            70,
+            71,
+            9,
+            10
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/application/suscripciones.py",
+          "counters": [
+            61,
+            61,
+            18,
+            18
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/config.py",
+          "counters": [
+            40,
+            44,
+            14,
+            18
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/domain/__init__.py",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/domain/beneficios_plan.py",
+          "counters": [
+            52,
+            52,
+            16,
+            16
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/domain/cotizacion.py",
+          "counters": [
+            62,
+            63,
+            21,
+            22
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/domain/datos_producto.py",
+          "counters": [
+            42,
+            43,
+            17,
+            18
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/domain/decision.py",
+          "counters": [
+            40,
+            40,
+            4,
+            4
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/domain/destinos_viaje.py",
+          "counters": [
+            7,
+            7,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/domain/dinero.py",
+          "counters": [
+            20,
+            20,
+            4,
+            4
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/domain/documentos.py",
+          "counters": [
+            6,
+            7,
+            1,
+            2
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/domain/errors.py",
+          "counters": [
+            32,
+            32,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/domain/modelo_academico.py",
+          "counters": [
+            36,
+            39,
+            17,
+            18
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/domain/modelo_climatico.py",
+          "counters": [
+            14,
+            14,
+            2,
+            2
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/domain/oferta_hipotecaria.py",
+          "counters": [
+            15,
+            15,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/domain/oferta_socio.py",
+          "counters": [
+            67,
+            70,
+            11,
+            12
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/domain/ofertas.py",
+          "counters": [
+            58,
+            58,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/domain/operacion_hipotecaria.py",
+          "counters": [
+            21,
+            21,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/domain/pago.py",
+          "counters": [
+            52,
+            52,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/domain/perfil_riesgo.py",
+          "counters": [
+            18,
+            18,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/domain/productos.py",
+          "counters": [
+            23,
+            23,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/domain/solicitud.py",
+          "counters": [
+            17,
+            17,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/domain/suscripcion.py",
+          "counters": [
+            45,
+            45,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/domain/tarifa.py",
+          "counters": [
+            24,
+            24,
+            2,
+            2
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/infrastructure/__init__.py",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/infrastructure/conciliacion_emision.py",
+          "counters": [
+            83,
+            100,
+            13,
+            20
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/infrastructure/pago_simulado.py",
+          "counters": [
+            37,
+            40,
+            9,
+            12
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/infrastructure/perfil_http.py",
+          "counters": [
+            115,
+            136,
+            15,
+            28
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/infrastructure/perfil_riesgo_simulado.py",
+          "counters": [
+            7,
+            7,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/infrastructure/perfil_simulado.py",
+          "counters": [
+            11,
+            11,
+            2,
+            2
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/infrastructure/persistence/__init__.py",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/infrastructure/persistence/admision_socios.py",
+          "counters": [
+            85,
+            87,
+            24,
+            26
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/infrastructure/persistence/database.py",
+          "counters": [
+            17,
+            24,
+            6,
+            12
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/infrastructure/persistence/models.py",
+          "counters": [
+            266,
+            266,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/infrastructure/persistence/repositorio_cotizaciones.py",
+          "counters": [
+            202,
+            222,
+            50,
+            74
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/infrastructure/persistence/repositorio_ofertas_socios.py",
+          "counters": [
+            29,
+            30,
+            1,
+            2
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/infrastructure/persistence/repositorio_operaciones_hipotecarias.py",
+          "counters": [
+            22,
+            22,
+            1,
+            2
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/infrastructure/persistence/repositorio_operaciones_socios.py",
+          "counters": [
+            28,
+            28,
+            4,
+            4
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/infrastructure/persistence/repositorio_pagos.py",
+          "counters": [
+            214,
+            239,
+            78,
+            100
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/infrastructure/persistence/repositorio_reglas.py",
+          "counters": [
+            37,
+            37,
+            6,
+            6
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/infrastructure/polizas_http.py",
+          "counters": [
+            20,
+            35,
+            0,
+            6
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/infrastructure/publicador_notificaciones.py",
+          "counters": [
+            47,
+            68,
+            5,
+            8
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "services/cotizacion/src/cotizacion/infrastructure/tarificador_por_regla.py",
+          "counters": [
+            14,
+            15,
+            3,
+            4
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/identidad/migrations/env.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/identidad/migrations/versions/0001_crear_usuarios_y_refresh_tokens.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/identidad/migrations/versions/0002_consentimientos.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/identidad/migrations/versions/0003_acuses_consentimiento.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/identidad/migrations/versions/0004_socios_y_asesores.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/identidad/migrations/versions/0005_usuarios_socios.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/identidad/migrations/versions/0006_acceso_biometrico.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/identidad/migrations/versions/0007_documento_cliente.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/identidad/migrations/versions/0008_datos_maestros_cliente.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/identidad/src/identidad/__init__.py",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "services/identidad/src/identidad/api/__init__.py",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "services/identidad/src/identidad/api/advisors.py",
+          "counters": [
+            59,
+            71,
+            15,
+            20
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/identidad/src/identidad/api/biometrics.py",
+          "counters": [
+            109,
+            111,
+            10,
+            12
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/identidad/src/identidad/api/consents.py",
+          "counters": [
+            46,
+            46,
+            10,
+            10
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/identidad/src/identidad/api/health.py",
+          "counters": [
+            5,
+            5,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/identidad/src/identidad/api/oauth.py",
+          "counters": [
+            80,
+            80,
+            14,
+            14
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/identidad/src/identidad/api/request_body.py",
+          "counters": [
+            13,
+            13,
+            6,
+            6
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/identidad/src/identidad/api/schemas.py",
+          "counters": [
+            62,
+            62,
+            16,
+            16
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/identidad/src/identidad/api/users.py",
+          "counters": [
+            32,
+            32,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/identidad/src/identidad/api/wellknown.py",
+          "counters": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/identidad/src/identidad/app.py",
+          "counters": [
+            110,
+            111,
+            11,
+            12
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/identidad/src/identidad/application/__init__.py",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "services/identidad/src/identidad/application/biometric_ports.py",
+          "counters": [
+            9,
+            9,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/identidad/src/identidad/application/biometric_service.py",
+          "counters": [
+            89,
+            93,
+            16,
+            20
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/identidad/src/identidad/application/ports.py",
+          "counters": [
+            10,
+            10,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/identidad/src/identidad/application/registration_service.py",
+          "counters": [
+            22,
+            22,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/identidad/src/identidad/application/token_service.py",
+          "counters": [
+            64,
+            65,
+            5,
+            6
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/identidad/src/identidad/config.py",
+          "counters": [
+            64,
+            66,
+            20,
+            22
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/identidad/src/identidad/consent_outbox.py",
+          "counters": [
+            72,
+            94,
+            17,
+            26
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "services/identidad/src/identidad/domain/__init__.py",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "services/identidad/src/identidad/domain/auth.py",
+          "counters": [
+            43,
+            43,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/identidad/src/identidad/domain/biometric.py",
+          "counters": [
+            27,
+            27,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/identidad/src/identidad/domain/consent.py",
+          "counters": [
+            40,
+            40,
+            4,
+            4
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/identidad/src/identidad/domain/documents.py",
+          "counters": [
+            10,
+            11,
+            1,
+            2
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/identidad/src/identidad/domain/errors.py",
+          "counters": [
+            9,
+            9,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/identidad/src/identidad/infrastructure/__init__.py",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "services/identidad/src/identidad/infrastructure/biometric_crypto.py",
+          "counters": [
+            55,
+            64,
+            11,
+            16
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/identidad/src/identidad/infrastructure/biometric_limiter.py",
+          "counters": [
+            13,
+            13,
+            2,
+            2
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/identidad/src/identidad/infrastructure/encrypted_login.py",
+          "counters": [
+            73,
+            74,
+            21,
+            22
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/identidad/src/identidad/infrastructure/jwt_issuer.py",
+          "counters": [
+            44,
+            44,
+            4,
+            4
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/identidad/src/identidad/infrastructure/memory_attempt_limiter.py",
+          "counters": [
+            32,
+            34,
+            6,
+            8
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/identidad/src/identidad/infrastructure/passwords.py",
+          "counters": [
+            19,
+            20,
+            1,
+            2
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/identidad/src/identidad/infrastructure/persistence/__init__.py",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "services/identidad/src/identidad/infrastructure/persistence/biometric_repository.py",
+          "counters": [
+            105,
+            107,
+            14,
+            16
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/identidad/src/identidad/infrastructure/persistence/consent_repository.py",
+          "counters": [
+            36,
+            37,
+            7,
+            8
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/identidad/src/identidad/infrastructure/persistence/database.py",
+          "counters": [
+            8,
+            11,
+            1,
+            4
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "services/identidad/src/identidad/infrastructure/persistence/models.py",
+          "counters": [
+            86,
+            86,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/identidad/src/identidad/infrastructure/persistence/refresh_token_repository.py",
+          "counters": [
+            56,
+            57,
+            13,
+            14
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/identidad/src/identidad/infrastructure/persistence/user_repository.py",
+          "counters": [
+            65,
+            69,
+            12,
+            18
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/identidad/src/identidad/infrastructure/redis_attempt_limiter.py",
+          "counters": [
+            25,
+            25,
+            8,
+            8
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/identidad/src/identidad/problems.py",
+          "counters": [
+            7,
+            7,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/notificaciones/migrations/env.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/notificaciones/migrations/versions/0001_notificaciones.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/notificaciones/src/notificaciones/__init__.py",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "services/notificaciones/src/notificaciones/app.py",
+          "counters": [
+            98,
+            116,
+            8,
+            16
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/notificaciones/src/notificaciones/domain.py",
+          "counters": [
+            83,
+            88,
+            13,
+            18
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/notificaciones/src/notificaciones/models.py",
+          "counters": [
+            49,
+            49,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/notificaciones/src/notificaciones/repository.py",
+          "counters": [
+            97,
+            108,
+            21,
+            28
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/notificaciones/src/notificaciones/service.py",
+          "counters": [
+            34,
+            37,
+            3,
+            6
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/perfilamiento/src/perfilamiento/__init__.py",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "services/perfilamiento/src/perfilamiento/adapters.py",
+          "counters": [
+            35,
+            60,
+            2,
+            8
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "services/perfilamiento/src/perfilamiento/app.py",
+          "counters": [
+            178,
+            220,
+            13,
+            26
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/perfilamiento/src/perfilamiento/application.py",
+          "counters": [
+            114,
+            121,
+            15,
+            22
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/perfilamiento/src/perfilamiento/client_information.py",
+          "counters": [
+            188,
+            198,
+            52,
+            62
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/perfilamiento/src/perfilamiento/domain.py",
+          "counters": [
+            186,
+            187,
+            13,
+            14
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/perfilamiento/src/perfilamiento/exceptions.py",
+          "counters": [
+            126,
+            136,
+            18,
+            26
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/perfilamiento/src/perfilamiento/fuentes.py",
+          "counters": [
+            81,
+            84,
+            23,
+            26
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/perfilamiento/src/perfilamiento/persistence.py",
+          "counters": [
+            309,
+            352,
+            71,
+            102
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/perfilamiento/src/perfilamiento/ports.py",
+          "counters": [
+            7,
+            7,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/perfilamiento/src/perfilamiento/resilience.py",
+          "counters": [
+            88,
+            92,
+            15,
+            16
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/polizas/migrations/env.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/polizas/migrations/versions/0001_polizas.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/polizas/src/polizas/__init__.py",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "services/polizas/src/polizas/app.py",
+          "counters": [
+            62,
+            66,
+            7,
+            10
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/polizas/src/polizas/domain/emision.py",
+          "counters": [
+            56,
+            57,
+            13,
+            14
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/polizas/src/polizas/infrastructure/models.py",
+          "counters": [
+            18,
+            18,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/polizas/src/polizas/infrastructure/repositorio.py",
+          "counters": [
+            43,
+            44,
+            7,
+            8
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/siniestros/migrations/env.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/siniestros/migrations/versions/0001_siniestros.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/siniestros/migrations/versions/0002_estado_historial.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/siniestros/migrations/versions/0003_resultados_operacion.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/siniestros/migrations/versions/0004_eventos_parametricos.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/siniestros/migrations/versions/0005_pagos_parametricos.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/siniestros/scripts/sembrar_local.py",
+          "counters": null,
+          "status": "Sin medición; no equivale a 0 %"
+        },
+        {
+          "path": "services/siniestros/src/siniestros/__init__.py",
+          "counters": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "status": "Sin líneas ejecutables"
+        },
+        {
+          "path": "services/siniestros/src/siniestros/app.py",
+          "counters": [
+            194,
+            221,
+            27,
+            36
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/siniestros/src/siniestros/domain/__init__.py",
+          "counters": [
+            90,
+            100,
+            21,
+            30
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/siniestros/src/siniestros/domain/estado.py",
+          "counters": [
+            47,
+            47,
+            14,
+            14
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/siniestros/src/siniestros/domain/pagos_parametricos.py",
+          "counters": [
+            37,
+            37,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/siniestros/src/siniestros/domain/parametricos.py",
+          "counters": [
+            45,
+            45,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/siniestros/src/siniestros/infrastructure/models.py",
+          "counters": [
+            11,
+            11,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/siniestros/src/siniestros/infrastructure/pagos_parametricos.py",
+          "counters": [
+            179,
+            200,
+            32,
+            54
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/siniestros/src/siniestros/infrastructure/parametricos.py",
+          "counters": [
+            144,
+            157,
+            38,
+            54
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/siniestros/src/siniestros/infrastructure/repositorio.py",
+          "counters": [
+            29,
+            32,
+            3,
+            4
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/siniestros/src/siniestros/media.py",
+          "counters": [
+            55,
+            159,
+            18,
+            94
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "services/siniestros/src/siniestros/models.py",
+          "counters": [
+            148,
+            148,
+            0,
+            0
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/siniestros/src/siniestros/parametric_worker.py",
+          "counters": [
+            0,
+            26,
+            0,
+            8
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "services/siniestros/src/siniestros/payment_worker.py",
+          "counters": [
+            0,
+            25,
+            0,
+            8
+          ],
+          "status": "Bajo 80 %"
+        },
+        {
+          "path": "services/siniestros/src/siniestros/policies.py",
+          "counters": [
+            33,
+            36,
+            2,
+            4
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/siniestros/src/siniestros/repository.py",
+          "counters": [
+            257,
+            311,
+            54,
+            96
+          ],
+          "status": "Alcanza 80 %"
+        },
+        {
+          "path": "services/siniestros/src/siniestros/storage.py",
+          "counters": [
+            68,
+            74,
+            2,
+            2
+          ],
+          "status": "Alcanza 80 %"
+        }
+      ],
+      "unmeasured_files": 52
     }
   ]
 }
