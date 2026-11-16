@@ -1,7 +1,7 @@
 # Cobertura de código
 
 **Corte:** 9 al 15 de noviembre de 2026, Colombia (UTC-5).
-**Origen:** nuevas mediciones locales sobre revisiones publicadas e integradas en `develop` al iniciar el corte; no son ejecuciones de Jenkins.
+**Origen:** nuevas mediciones locales sobre las revisiones publicadas e integradas indicadas abajo; no son ejecuciones de Jenkins ni un indicador del último `develop`.
 
 ![Cobertura de líneas de Web, Android y Backend](https://raw.githubusercontent.com/wiki/Migue765/backend-solventa/assets/cobertura/cobertura-codigo.png?corte=2026-11-15-local)
 
@@ -22,6 +22,8 @@ La referencia es **80 %**. Calculamos líneas o ramas cubiertas / medidas; no pr
 - **Backend:** Scripts Python y nueve servicios. Suma de contadores disjuntos; sin promedio de porcentajes.
 
 Estas revisiones no incluyen el PR web [#93](https://github.com/JazminCorAndes/solventa-web-pf2/pull/93), los PR backend [#114](https://github.com/Migue765/backend-solventa/pull/114) y [#129](https://github.com/Migue765/backend-solventa/pull/129), ni los cambios Android de la demo local. Seguían sin integrar al iniciar las mediciones.
+
+Durante el trabajo, Backend integró el [PR #118](https://github.com/Migue765/backend-solventa/pull/118) en `develop` (`a6c7c0f`). Este corte conserva la revisión medida `2406ee8`; no atribuimos estas cifras al código nuevo.
 
 Los archivos sin instrumentación no equivalen a 0 %. La cobertura no acredita E2E, cámara/GPS, disponibilidad en AWS ni aceptación productiva.
 
