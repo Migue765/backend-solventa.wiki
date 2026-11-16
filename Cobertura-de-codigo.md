@@ -7,6 +7,8 @@
 
 [Descargar PNG](https://raw.githubusercontent.com/wiki/Migue765/backend-solventa/assets/cobertura/cobertura-codigo.png?corte=2026-11-15-local) · [Datos del corte](https://raw.githubusercontent.com/wiki/Migue765/backend-solventa/assets/cobertura/mediciones.json?corte=2026-11-15-local)
 
+[Consultar reporte completo por archivo (PDF, 26 páginas)](https://raw.githubusercontent.com/wiki/Migue765/backend-solventa/assets/cobertura/Reporte-cobertura-por-archivo-Solventa-20261115.pdf)
+
 | Repositorio | Líneas cubiertas / medidas | Líneas | Ramas | Pruebas correctas / fallidas / omitidas |
 | --- | ---: | ---: | ---: | ---: |
 | Web | 6,510 / 7,074 | **92,03 %** | 87,98 % | 1443 / 0 / 0 |
