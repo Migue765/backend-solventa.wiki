@@ -22,3 +22,5 @@ Perfilamiento y los demás servicios previstos se relacionan con su estado en [H
 [VIDEOS avance Sprint 3](Videos-avance-Sprint-3)
 
 [VIDEOS avance Sprint 3 (semana 2)](Videos-avance-Sprint-3-semana-2)
+
+[VIDEOS avance Sprint 3 (semana 3)](VIDEOS-avance-Sprint-3-%28semana-3%29)
