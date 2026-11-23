@@ -1,29 +1,22 @@
 # Cobertura de código
 
-**Corte:** 9 al 15 de noviembre de 2026, Colombia (UTC-5).
-**Origen:** mediciones locales de cobertura de Web, Android y Backend.
+**Informe al 22 de noviembre de 2026** · Colombia (UTC-5).
 
-![Cobertura de líneas de Web, Android y Backend](https://raw.githubusercontent.com/wiki/Migue765/backend-solventa/assets/cobertura/cobertura-codigo.png?corte=2026-11-15-local)
+Las tres últimas mediciones de cobertura de líneas superan la referencia del 80 %. Android incorpora la medición de Jenkins del 21 de noviembre. Web y Backend conservan las cifras del corte del 15.
 
-[Descargar PNG](https://raw.githubusercontent.com/wiki/Migue765/backend-solventa/assets/cobertura/cobertura-codigo.png?corte=2026-11-15-local) · [Datos del corte](https://raw.githubusercontent.com/wiki/Migue765/backend-solventa/assets/cobertura/mediciones.json?corte=2026-11-15-local)
+![Última cobertura de líneas por componente al 22 de noviembre](https://raw.githubusercontent.com/wiki/Migue765/backend-solventa/assets/cobertura/Solventa-Grafica-cobertura-al-22-noviembre-2026.png)
 
-[Consultar reporte completo por archivo (PDF, 26 páginas)](https://raw.githubusercontent.com/wiki/Migue765/backend-solventa/assets/cobertura/Reporte-cobertura-por-archivo-Solventa-20261115.pdf)
+[Reporte por archivo (PDF, 28 páginas)](https://raw.githubusercontent.com/wiki/Migue765/backend-solventa/assets/cobertura/Reporte-cobertura-por-archivo-Solventa-20261122.pdf) · [Descargar gráfica (PNG)](https://raw.githubusercontent.com/wiki/Migue765/backend-solventa/assets/cobertura/Solventa-Grafica-cobertura-al-22-noviembre-2026.png)
 
-| Repositorio | Líneas cubiertas / medidas | Líneas | Ramas | Pruebas correctas / fallidas / omitidas |
-| --- | ---: | ---: | ---: | ---: |
-| Web | 6,510 / 7,074 | **92,03 %** | 87,98 % | 1443 / 0 / 0 |
-| Android | 6,105 / 6,766 | **90,23 %** | 77,03 % | 533 / 0 / 1 |
-| Backend | 11,814 / 13,377 | **88,32 %** | 68,40 % | 2050 / 0 / 3 |
+| Componente | Medición | Líneas cubiertas / medidas | Líneas | Ramas | Revisión medida |
+| --- | --- | ---: | ---: | ---: | --- |
+| Web | Corte del 15 de noviembre | 6.510 / 7.074 | **92,03 %** | 87,98 % | [`e8b0a90`](https://github.com/JazminCorAndes/solventa-web-pf2/commit/e8b0a90d73889395fabdcdb2b3cf534cfd49cf19) |
+| Android | 21 de noviembre, Jenkins | 6.698 / 7.379 | **90,77 %** | 77,86 % | [`d5615f1`](https://github.com/JUANES545/solventa-app-pf2/commit/d5615f13f2e9efaafd86fa15f902a19fec4c67b4) |
+| Backend | Corte del 15 de noviembre | 11.814 / 13.377 | **88,32 %** | 68,40 % | [`2406ee8`](https://github.com/Migue765/backend-solventa/commit/2406ee8711bb6331076379e13800c9ed232d8d32) |
 
-## Alcance
+La cobertura de ramas supera el 80 % en Web. Android y Backend quedan por debajo de esa referencia. El PDF incluye la fecha de cada tabla y el desglose de las 105 fuentes de Android. El [resultado de cobertura del PR #74](https://github.com/JUANES545/solventa-app-pf2/runs/136936368818) está disponible en GitHub.
 
-La referencia es **80 %**. Calculamos líneas o ramas cubiertas / medidas por repositorio. En Backend sumamos contadores de módulos disjuntos.
-
-- **Web:** pruebas unitarias con Angular/Vitest V8.
-- **Android:** pruebas unitarias JVM con JaCoCo y clases debug transformadas por Hilt.
-- **Backend:** scripts Python y nueve servicios medidos con coverage.py.
-
-## Backend por módulo
+## Backend por módulo · corte del 15 de noviembre
 
 | Módulo | Líneas cubiertas / medidas | Líneas | Ramas |
 | --- | ---: | ---: | ---: |
@@ -38,8 +31,4 @@ La referencia es **80 %**. Calculamos líneas o ramas cubiertas / medidas por re
 | polizas | 179 / 185 | 96,76 % | 84,38 % |
 | siniestros | 1337 / 1629 | 82,07 % | 52,23 % |
 
-## Trazabilidad
-
-El [JSON del corte](https://raw.githubusercontent.com/wiki/Migue765/backend-solventa/assets/cobertura/mediciones.json?corte=2026-11-15-local) conserva SHA, árbol, comandos, resultados, contadores y hashes de los XML. Web coteja líneas XML con HTML de V8 y toma las ramas del HTML; Android usa JaCoCo JVM; Backend usa coverage.py por módulo.
-
-Conservamos los cortes anteriores en el historial de esta wiki.
+**Corte anterior:** [reporte por archivo del 15 de noviembre](https://raw.githubusercontent.com/wiki/Migue765/backend-solventa/assets/cobertura/Reporte-cobertura-por-archivo-Solventa-20261115.pdf) · [datos de esa medición](https://raw.githubusercontent.com/wiki/Migue765/backend-solventa/assets/cobertura/mediciones.json?corte=2026-11-15-local).
