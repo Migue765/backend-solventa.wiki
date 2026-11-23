@@ -1,0 +1,4 @@
+# VIDEOS avance Sprint 3 (semana 3)
+
+- [VIDEO DEMO WEB](https://uniandes-my.sharepoint.com/:v:/g/personal/jn_cordobap1_uniandes_edu_co/IQA8ue-jqeLlTLDVj8NscGwFARe9Q7ZQ3N7W2HjWRTkP1Mg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ALrUaE)
+- [VIDEO DEMO ANDROID](https://uniandes.sharepoint.com/:v:/s/Section_20261410027/IQCsy3RVj-XSRo7ROFRnjSXRAZDpJHa8pz1NH11IF3_x6Fk?e=Fjd4Tm&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
